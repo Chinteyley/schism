@@ -1,0 +1,2492 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "schism-2026-12-16T09-23-12-802Z",
+  "createdAt": "2026-12-16T18:58:06.482Z",
+  "mode": "live_savant",
+  "manifest": {
+    "version": "1.0.0",
+    "generatedAt": "2026-12-16T09:01:38.422Z",
+    "spec": {
+      "repo": "https://github.com/tc39/ecma262",
+      "commitSha": "7cff4afe1dd8ee44d877de8dd7e6853f71cf1fd1",
+      "rawBytes": 3094177,
+      "packedBytes": 2279795,
+      "clauseCount": 2229,
+      "lines": 33100
+    },
+    "engine": {
+      "repo": "https://github.com/quickjs-ng/quickjs",
+      "commitSha": "6ec23107805f2bec02cd06d70eceee037c6095b9",
+      "qjsBinaryPath": "/Users/chintey/Code/schism/.cache/upstream/quickjs/build/qjs",
+      "files": [
+        {
+          "name": "quickjs.c",
+          "bytes": 2160386,
+          "lines": 65393,
+          "sha256": "b62de56b2a608fec15e1415d972d127295ad329ea59e9654a99aca48fe2c4011"
+        },
+        {
+          "name": "quickjs.h",
+          "bytes": 69127,
+          "lines": 1526,
+          "sha256": "8f8e02c1d18a9df4591f51971355a04c2a0adef16e6dcbf6394c953b211dacc3"
+        },
+        {
+          "name": "quickjs-atom.h",
+          "bytes": 8212,
+          "lines": 280,
+          "sha256": "8045b870825a43ecdb50692aac7ad21b43139b288df466ca5f7b780bde4ac13f"
+        },
+        {
+          "name": "quickjs-opcode.h",
+          "bytes": 15831,
+          "lines": 378,
+          "sha256": "0054b0c45fd091afa308c3fb93b5862e0b071235918d3d73e413d23fce388bbc"
+        },
+        {
+          "name": "quickjs-c-atomics.h",
+          "bytes": 2305,
+          "lines": 55,
+          "sha256": "29883c742a5c512278fce54d19b1b9af949006e1d7dfc9ffa2e0946b184d8c5c"
+        },
+        {
+          "name": "libregexp.c",
+          "bytes": 115694,
+          "lines": 3524,
+          "sha256": "4486d1065d4ef9c932858c1514e3d09c7b06f454b93f0dba32aa87384c976fde"
+        },
+        {
+          "name": "libregexp.h",
+          "bytes": 3892,
+          "lines": 107,
+          "sha256": "8e2fdae8b0672b2631c2a1a2f965c7b291add6ddb9b34b38beaaa979eeb1689c"
+        },
+        {
+          "name": "libregexp-opcode.h",
+          "bytes": 2887,
+          "lines": 74,
+          "sha256": "2a98d646089f3a72f25480116297c5fdb5b28fd9f815447273951f4ade4a115e"
+        },
+        {
+          "name": "libunicode.c",
+          "bytes": 61118,
+          "lines": 2071,
+          "sha256": "17bf9a5085e3aaed1662476b5f780837b80de87d841dd681658248ed8f60556d"
+        },
+        {
+          "name": "libunicode.h",
+          "bytes": 5278,
+          "lines": 173,
+          "sha256": "ad13f66aaea3fab1616e84b9c048f2a315e1bdbab628b966617a7a3e55bcba2b"
+        },
+        {
+          "name": "libunicode-table.h",
+          "bytes": 251190,
+          "lines": 5161,
+          "sha256": "5840a921ac11664b505ee37b1219f518fff2a04972fe848b4bdf1e85c5a0bd83"
+        },
+        {
+          "name": "dtoa.c",
+          "bytes": 44854,
+          "lines": 1620,
+          "sha256": "a8d2cf2d04db406e0c16acdd95ab0e709d309902865722f41dac07a1ba5676af"
+        },
+        {
+          "name": "dtoa.h",
+          "bytes": 3357,
+          "lines": 88,
+          "sha256": "1c4a4540c0038632c8a4c225472fbc21bd476fb35c4da4a857a11965b58231b9"
+        },
+        {
+          "name": "cutils.h",
+          "bytes": 65313,
+          "lines": 2375,
+          "sha256": "99716162b75ba5b90be361f5970298f2c62295fe03f6ff13ef59190e63c39115"
+        },
+        {
+          "name": "list.h",
+          "bytes": 3177,
+          "lines": 108,
+          "sha256": "cb6e24e8ee54bccdd66234fe54cd702d1160b9841db2b9b9adeb5003afe301d5"
+        },
+        {
+          "name": "builtin-array-fromasync.h",
+          "bytes": 5652,
+          "lines": 122,
+          "sha256": "d313ac1e47eaa08f39b2cb0929a512d88e492906c400f650e141d00b79faa905"
+        },
+        {
+          "name": "builtin-iterator-zip.h",
+          "bytes": 15442,
+          "lines": 322,
+          "sha256": "54834b615ddc59541515a7aa6d2c66fbfbf3213608f52e463d2469d63d395465"
+        },
+        {
+          "name": "builtin-iterator-zip-keyed.h",
+          "bytes": 15074,
+          "lines": 314,
+          "sha256": "5b015a8063088987f0fb19357c9da5ec44a7197493fdbb23740fde8f470049a4"
+        },
+        {
+          "name": "quickjs-libc.c",
+          "bytes": 145030,
+          "lines": 5085,
+          "sha256": "10e269d38079be386c359a0bd8f892f79d2d759b0b2f295c73987b62352277b2"
+        },
+        {
+          "name": "quickjs-libc.h",
+          "bytes": 4389,
+          "lines": 88,
+          "sha256": "55c6b4504124941903fc09c35aecedddb88fa45c27d5e62c65962bb670ae17d1"
+        }
+      ],
+      "totalBytes": 2998208,
+      "totalLines": 88864,
+      "excludedPatterns": [
+        "tests/*",
+        "test262/*",
+        "test262_errors.txt",
+        "test262*.conf",
+        "run-test262.c",
+        "api-test.c",
+        "ctest.c",
+        "fuzz.c",
+        "lre-test.c",
+        "Changelog",
+        "docs/*"
+      ]
+    },
+    "prefix": {
+      "path": "/Users/chintey/Code/schism/.cache/corpus/prefix.txt",
+      "totalBytes": 5766677,
+      "totalChars": 5761743,
+      "estimatedTokensBpe": 1719923,
+      "tokenEstimateNote": "Estimated at ~3.35 chars/token for C + spec prose; exact count recorded from subq-savant-1.4 usage.prompt_tokens on live runs.",
+      "sha256": "fdf4db884b887ab9d1c5b50da500d5f0f43cdb79a0b42ed51255b257da65b145",
+      "promptCacheKey": "schism-ecma262-qjs-fdf4db884b887ab9"
+    }
+  },
+  "usageSummary": {
+    "requests": 15,
+    "totalPromptTokens": 14849966,
+    "totalCachedTokens": 11280256,
+    "totalCompletionTokens": 360996,
+    "totalReasoningTokens": 346283,
+    "avgCacheHitRatio": 0.7596,
+    "estimatedListUsd": 0.650271
+  },
+  "usageRecords": [
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxpyskp7_yssbxc",
+      "promptCacheKey": "schism-ecma262-qjs-fdf4db884b887ab9",
+      "promptTokens": 1839275,
+      "cachedTokens": 1839232,
+      "completionTokens": 24608,
+      "reasoningTokens": 22575,
+      "cacheHitRatio": 1,
+      "latencyMs": 446427,
+      "estimatedListUsd": 0.030701
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq08xiv_mudg1c",
+      "promptCacheKey": "schism-ecma262-qjs-fdf4db884b887ab9",
+      "promptTokens": 1839285,
+      "cachedTokens": 1839232,
+      "completionTokens": 62117,
+      "reasoningTokens": 60562,
+      "cacheHitRatio": 1,
+      "latencyMs": 870532,
+      "estimatedListUsd": 0.049456
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxpzj1mf_smp0dt",
+      "promptCacheKey": "schism-ecma262-qjs-fdf4db884b887ab9",
+      "promptTokens": 1839313,
+      "cachedTokens": 1839232,
+      "completionTokens": 59326,
+      "reasoningTokens": 57358,
+      "cacheHitRatio": 1,
+      "latencyMs": 909323,
+      "estimatedListUsd": 0.048063
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq0rj4c_2rt692",
+      "promptCacheKey": "schism-rag-bm25_128k-bench-string",
+      "promptTokens": 126028,
+      "cachedTokens": 125952,
+      "completionTokens": 3502,
+      "reasoningTokens": 3041,
+      "cacheHitRatio": 0.9994,
+      "latencyMs": 79742,
+      "estimatedListUsd": 0.003018
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq0rh4i_8eiprm",
+      "promptCacheKey": "schism-rag-bm25_128k-bench-array",
+      "promptTokens": 119967,
+      "cachedTokens": 119936,
+      "completionTokens": 32227,
+      "reasoningTokens": 31702,
+      "cacheHitRatio": 0.9997,
+      "latencyMs": 963360,
+      "estimatedListUsd": 0.017316
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq1cbkv_lf3smf",
+      "promptCacheKey": "schism-rag-bm25_128k-bench-math-number-collections",
+      "promptTokens": 125049,
+      "cachedTokens": 0,
+      "completionTokens": 4814,
+      "reasoningTokens": 4191,
+      "cacheHitRatio": 0,
+      "latencyMs": 98613,
+      "estimatedListUsd": 0.014912
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq1c994_p1plcf",
+      "promptCacheKey": "schism-rag-bm25_128k-bench-object",
+      "promptTokens": 125006,
+      "cachedTokens": 0,
+      "completionTokens": 13769,
+      "reasoningTokens": 13463,
+      "cacheHitRatio": 0,
+      "latencyMs": 222245,
+      "estimatedListUsd": 0.019385
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq1h582_miqgni",
+      "promptCacheKey": "schism-rag-bm25_384k-bench-string",
+      "promptTokens": 372409,
+      "cachedTokens": 0,
+      "completionTokens": 3674,
+      "reasoningTokens": 2936,
+      "cacheHitRatio": 0,
+      "latencyMs": 71614,
+      "estimatedListUsd": 0.039078
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq1h473_q5ffts",
+      "promptCacheKey": "schism-rag-bm25_384k-bench-array",
+      "promptTokens": 360409,
+      "cachedTokens": 0,
+      "completionTokens": 42334,
+      "reasoningTokens": 41650,
+      "cacheHitRatio": 0,
+      "latencyMs": 943467,
+      "estimatedListUsd": 0.057208
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq21ag4_y59xg8",
+      "promptCacheKey": "schism-rag-bm25_384k-bench-object",
+      "promptTokens": 371569,
+      "cachedTokens": 0,
+      "completionTokens": 4161,
+      "reasoningTokens": 3805,
+      "cacheHitRatio": 0,
+      "latencyMs": 65762,
+      "estimatedListUsd": 0.039237
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxq21f1u_m42ihz",
+      "promptCacheKey": "schism-rag-bm25_384k-bench-math-number-collections",
+      "promptTokens": 375629,
+      "cachedTokens": 0,
+      "completionTokens": 21422,
+      "reasoningTokens": 20574,
+      "cacheHitRatio": 0,
+      "latencyMs": 447148,
+      "estimatedListUsd": 0.048274
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxqgrrt4_l07a6b",
+      "promptCacheKey": "schism-mutant-ecma262-qjs-3a241bbdc06dcbee",
+      "promptTokens": 1839004,
+      "cachedTokens": 1838976,
+      "completionTokens": 38355,
+      "reasoningTokens": 36916,
+      "cacheHitRatio": 1,
+      "latencyMs": 859348,
+      "estimatedListUsd": 0.03757
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxqha64d_ztl8nj",
+      "promptCacheKey": "schism-mutant-ecma262-qjs-3a241bbdc06dcbee",
+      "promptTokens": 1839006,
+      "cachedTokens": 1838848,
+      "completionTokens": 10740,
+      "reasoningTokens": 10029,
+      "cacheHitRatio": 0.9999,
+      "latencyMs": 231841,
+      "estimatedListUsd": 0.023774
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxqhb3sy_os0jbi",
+      "promptCacheKey": "schism-mutant-ecma262-qjs-3a241bbdc06dcbee",
+      "promptTokens": 1838990,
+      "cachedTokens": 0,
+      "completionTokens": 12506,
+      "reasoningTokens": 11188,
+      "cacheHitRatio": 0,
+      "latencyMs": 328999,
+      "estimatedListUsd": 0.190152
+    },
+    {
+      "model": "subq-savant-1.4",
+      "provider": "subq",
+      "endpoint": "chat.completions",
+      "requestId": "chatcmpl-mxqhh6s3_0ya02n",
+      "promptCacheKey": "schism-mutant-ecma262-qjs-3a241bbdc06dcbee",
+      "promptTokens": 1839027,
+      "cachedTokens": 1838848,
+      "completionTokens": 27441,
+      "reasoningTokens": 26293,
+      "cacheHitRatio": 0.9999,
+      "latencyMs": 591779,
+      "estimatedListUsd": 0.032127
+    }
+  ],
+  "wildFindings": [
+    {
+      "title": "DataView.prototype.byteLength throws TypeError instead of returning +0 when the view is out of bounds or detached",
+      "specClauseId": "sec-get-dataview.prototype.bytelength",
+      "specStepQuote": "If IsViewOutOfBounds(_viewRecord_) is *true*, return *+0*𝔽.",
+      "implFile": "quickjs.c",
+      "implLine": 62508,
+      "implLineEnd": 62509,
+      "hypothesis": "js_dataview_get_byteLength calls dataview_is_oob and, when it is true (detached buffer or a resizable buffer shrunk past the view), throws a TypeError. ECMA-262 requires the byteLength accessor to return +0 in exactly that case; only GetViewByteLength after the check may throw.",
+      "probeJs": "const ab = new ArrayBuffer(8); const dv = new DataView(ab); ab.transfer(); try { return dv.byteLength; } catch (e) { return e.constructor.name; }",
+      "severity": "medium",
+      "id": "typedarray-rab-1",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "get DataView.prototype.byteLength",
+        "specExcerpt": "<<<CLAUSE id=\"sec-get-dataview.prototype.bytelength\" title=\"get DataView.prototype.byteLength\">>>\nget DataView.prototype.byteLength\n`DataView.prototype.byteLength` is an accessor property whose set accessor function is *undefined*. Its get accessor function performs the following steps when called:\n1. Let _obj_ be the *this* value.\n1. Perform ? RequireInternalSlot(_obj_, [[DataView]]).\n1. Assert: _obj_ has a [[ViewedArrayBuffer]] internal slot.\n1. Let _viewRecord_ be MakeDataViewWithBufferWitnessRecord(_obj_, ~seq-cst~).\n1. If IsViewOutOfBounds(_viewRecord_) is *true*, return *+0*𝔽.\n1. Let _size_ be GetViewByteLength(_viewRecord_).\n1. Return 𝔽(_size_).",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   62500 | {\n   62501 |     JSArrayBuffer *abuf;\n   62502 |     JSTypedArray *ta;\n   62503 |     JSObject *p;\n   62504 | \n   62505 |     p = get_dataview(ctx, this_val);\n   62506 |     if (!p)\n   62507 |         return JS_EXCEPTION;\n>> 62508 |     if (dataview_is_oob(p))\n   62509 |         return JS_ThrowTypeErrorArrayBufferOOB(ctx);\n   62510 |     ta = p->u.typed_array;\n   62511 |     if (ta->track_rab) {\n   62512 |         abuf = ta->buffer->u.array_buffer;\n   62513 |         return js_uint32(abuf->byte_length - ta->offset);\n   62514 |     }\n   62515 |     return js_uint32(ta->length);\n   62516 | }"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "\"TypeError\"",
+          "durationMs": 12,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "0",
+          "durationMs": 114,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "\"TypeError\"",
+          "durationMs": 43,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "\"TypeError\"",
+          "durationMs": 23,
+          "exitCode": 0
+        }
+      },
+      "verdict": "ORACLE_DISAGREEMENT",
+      "verdictReason": "Reference oracles disagree: engine262=value:0, V8=value:\"TypeError\", JSC=value:\"TypeError\", QuickJS=value:\"TypeError\".",
+      "novelty": "UNCLASSIFIED",
+      "verifiedAt": "2026-12-16T10:12:41.715Z"
+    },
+    {
+      "title": "ArrayBuffer.prototype.maxByteLength returns the maximum length for a detached resizable buffer instead of +0",
+      "specClauseId": "sec-get-arraybuffer.prototype.maxbytelength",
+      "specStepQuote": "If IsDetachedBuffer(_obj_) is *true*, return *+0*𝔽.",
+      "implFile": "quickjs.c",
+      "implLine": 60841,
+      "implLineEnd": 60843,
+      "hypothesis": "js_array_buffer_get_maxByteLength never tests the detached flag: for a resizable buffer it returns [[ArrayBufferMaxByteLength]] (e.g. 16) even after the buffer was detached by transfer(). The spec returns +0 for any detached ArrayBuffer.",
+      "probeJs": "const ab = new ArrayBuffer(8, { maxByteLength: 16 }); ab.transfer(); return ab.maxByteLength;",
+      "severity": "high",
+      "id": "typedarray-rab-2",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "get ArrayBuffer.prototype.maxByteLength",
+        "specExcerpt": "<<<CLAUSE id=\"sec-get-arraybuffer.prototype.maxbytelength\" title=\"get ArrayBuffer.prototype.maxByteLength\">>>\nget ArrayBuffer.prototype.maxByteLength\n`ArrayBuffer.prototype.maxByteLength` is an accessor property whose set accessor function is *undefined*. Its get accessor function performs the following steps when called:\n1. Let _obj_ be the *this* value.\n1. Perform ? RequireInternalSlot(_obj_, [[ArrayBufferData]]).\n1. If IsSharedArrayBuffer(_obj_) is *true*, throw a *TypeError* exception.\n1. If IsDetachedBuffer(_obj_) is *true*, return *+0*𝔽.\n1. If IsFixedLengthArrayBuffer(_obj_) is *true*, then\n1. Let _length_ be _obj_.[[ArrayBufferByteLength]].\n1. Else,\n1. Let _length_ be _obj_.[[ArrayBufferMaxByteLength]].\n1. Return 𝔽(_length_).",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   60833 |             goto exception;\n   60834 |         if (mapping) {\n   60835 |             args[0] = v;\n   60836 |             args[1] = js_int32(k);\n   60837 |             v2 = JS_Call(ctx, mapfn, this_arg, 2, args);\n   60838 |             JS_FreeValue(ctx, v);\n   60839 |             v = v2;\n   60840 |             if (JS_IsException(v))\n>> 60841 |                 goto exception;\n   60842 |         }\n   60843 |         if (JS_SetPropertyInt64(ctx, r, k, v) < 0)\n   60844 |             goto exception;\n   60845 |     }\n   60846 |     goto done;\n   60847 | \n   60848 |  exception_close:\n   60849 |     if (!JS_IsUndefined(stack[0]))"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "16",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "0",
+          "durationMs": 72,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "0",
+          "durationMs": 33,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "0",
+          "durationMs": 7,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:0) vs QuickJS (value:16).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:12:41.798Z"
+    },
+    {
+      "title": "ArrayBuffer.prototype.resize coerces newLength before checking that the buffer is resizable",
+      "specClauseId": "sec-arraybuffer.prototype.resize",
+      "specStepQuote": "Perform ? RequireInternalSlot(_obj_, [[ArrayBufferMaxByteLength]]).",
+      "implFile": "quickjs.c",
+      "implLine": 60083,
+      "implLineEnd": 60088,
+      "hypothesis": "js_array_buffer_resize calls JS_ToInt64 (which runs user valueOf/Symbol.toPrimitive) before testing array_buffer_is_resizable. The spec requires the [[ArrayBufferMaxByteLength]] slot check first, so on a non-resizable buffer the argument must not be coerced at all.",
+      "probeJs": "const ab = new ArrayBuffer(8); let coerced = false; try { ab.resize({ valueOf() { coerced = true; return 4; } }); } catch (e) {} return coerced;",
+      "severity": "medium",
+      "id": "typedarray-rab-3",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "ArrayBuffer.prototype.resize ( _newLength_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-arraybuffer.prototype.resize\" title=\"ArrayBuffer.prototype.resize ( _newLength_ )\">>>\nArrayBuffer.prototype.resize ( _newLength_ )\nThis method performs the following steps when called:\n1. Let _obj_ be the *this* value.\n1. Perform ? RequireInternalSlot(_obj_, [[ArrayBufferMaxByteLength]]).\n1. If IsSharedArrayBuffer(_obj_) is *true*, throw a *TypeError* exception.\n1. Let _newByteLength_ be ? ToIndex(_newLength_).\n1. If IsDetachedBuffer(_obj_) is *true*, throw a *TypeError* exception.\n1. If _newByteLength_ > _obj_.[[ArrayBufferMaxByteLength]], throw a *RangeError* exception.\n1. Let _hostHandled_ be ? HostResizeArrayBuffer(_obj_, _newByteLength_).\n1. If _hostHandled_ is ~handled~, return *undefined*.\n1. Let _oldBlock_ be _obj_.[[ArrayBufferData]].\n1. Let _newBlock_ be ? CreateByteDataBlock(_newByteLength_).\n1. Let _copyLength_ be min(_newByteLength_, _obj_.[[ArrayBufferByteLength]]).\n1. Perform CopyDataBlockBytes(_newBlock_, 0, _oldBlock_, 0, _copyLength_).\n1. NOTE: Neither creation of the new Data Block nor copying from the old Data Block are observable. Implementations may implement this method as in-place growth or shrinkage.\n1. Set _obj_.[[ArrayBufferData]] to _newBlock_.\n1. Set _obj_.[[ArrayBufferByteLength]] to _newByteLength_.\n1. Return *undefined*.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   60075 |     uint8_t *data;\n   60076 |     int64_t len;\n   60077 | \n   60078 |     abuf = JS_GetOpaque2(ctx, this_val, class_id);\n   60079 |     if (!abuf)\n   60080 |         return JS_EXCEPTION;\n   60081 |     if (abuf->immutable)\n   60082 |         return JS_ThrowTypeErrorImmutableArrayBuffer(ctx);\n>> 60083 |     if (JS_ToInt64(ctx, &len, argv[0]))\n   60084 |         return JS_EXCEPTION;\n   60085 |     if (abuf->detached)\n   60086 |         return JS_ThrowTypeErrorDetachedArrayBuffer(ctx);\n   60087 |     if (!array_buffer_is_resizable(abuf))\n   60088 |         return JS_ThrowTypeError(ctx, \"array buffer is not resizable\");\n   60089 |     if (len < 0 || len > abuf->max_byte_length) {\n   60090 |     bad_length:\n   60091 |         return JS_ThrowRangeError(ctx, \"invalid array buffer length\");"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "true",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "false",
+          "durationMs": 70,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "false",
+          "durationMs": 31,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "false",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:false) vs QuickJS (value:true).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:12:41.877Z"
+    },
+    {
+      "title": "TypedArray constructor rejects an out-of-range byteOffset before coercing the length argument",
+      "specClauseId": "sec-initializetypedarrayfromarraybuffer",
+      "specStepQuote": "Let _newLength_ be ? ToIndex(_length_).",
+      "implFile": "quickjs.c",
+      "implLine": 62293,
+      "implLineEnd": 62303,
+      "hypothesis": "js_typed_array_constructor checks `offset > abuf->byte_length` (throwing RangeError) before it converts argv[2] with JS_ToIndex. ECMA-262 performs ToIndex(length) before the buffer byte length check, so an object length argument must be coerced (observable side effect) even when the offset is already invalid.",
+      "probeJs": "const ab = new ArrayBuffer(8); let coerced = false; try { new Uint8Array(ab, 100, { valueOf() { coerced = true; return 0; } }); } catch (e) {} return coerced;",
+      "severity": "medium",
+      "id": "typedarray-rab-4",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "sec-initializetypedarrayfromarraybuffer",
+        "specExcerpt": "<<<CLAUSE id=\"sec-initializetypedarrayfromarraybuffer\" title=\"sec-initializetypedarrayfromarraybuffer\">>>\nInitializeTypedArrayFromArrayBuffer (\n_obj_: a TypedArray,\n_buffer_: an ArrayBuffer or a SharedArrayBuffer,\n_byteOffset_: an ECMAScript language value,\n_length_: an ECMAScript language value,\n): either a normal completion containing ~unused~ or a throw completion\n1. Let _elementSize_ be TypedArrayElementSize(_obj_).\n1. Let _offset_ be ? ToIndex(_byteOffset_).\n1. If _offset_ modulo _elementSize_ ≠ 0, throw a *RangeError* exception.\n1. Let _bufferIsFixedLength_ be IsFixedLengthArrayBuffer(_buffer_).\n1. If _length_ is not *undefined*, then\n1. Let _newLength_ be ? ToIndex(_length_).\n1. If IsDetachedBuffer(_buffer_) is *true*, throw a *TypeError* exception.\n1. Let _bufferByteLength_ be ArrayBufferByteLength(_buffer_, ~seq-cst~).\n1. If _length_ is *undefined* and _bufferIsFixedLength_ is *false*, then\n1. If _offset_ > _bufferByteLength_, throw a *RangeError* exception.\n1. Set _obj_.[[ByteLength]] to ~auto~.\n1. Set _obj_.[[ArrayLength]] to ~auto~.\n1. Else,\n1. If _length_ is *undefined*, then\n1. If _bufferByteLength_ modulo _elementSize_ ≠ 0, throw a *RangeError* exception.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   62285 |         JSObject *p = JS_VALUE_GET_OBJ(argv[0]);\n   62286 |         if (p->class_id == JS_CLASS_ARRAY_BUFFER ||\n   62287 |             p->class_id == JS_CLASS_SHARED_ARRAY_BUFFER) {\n   62288 |             abuf = p->u.array_buffer;\n   62289 |             if (JS_ToIndex(ctx, &offset, argv[1]))\n   62290 |                 return JS_EXCEPTION;\n   62291 |             if (abuf->detached)\n   62292 |                 return JS_ThrowTypeErrorDetachedArrayBuffer(ctx);\n>> 62293 |             if ((offset & ((1 << size_log2) - 1)) != 0 ||\n   62294 |                 offset > abuf->byte_length)\n   62295 |                 return JS_ThrowRangeError(ctx, \"invalid offset\");\n   62296 |             if (JS_IsUndefined(argv[2])) {\n   62297 |                 track_rab = array_buffer_is_resizable(abuf);\n   62298 |                 if (!track_rab)\n   62299 |                     if ((abuf->byte_length & ((1 << size_log2) - 1)) != 0)\n   62300 |                         goto invalid_length;\n   62301 |                 len = (abuf->byte_length - offset) >> size_log2;"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "false",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "true",
+          "durationMs": 68,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "true",
+          "durationMs": 28,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "true",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:true) vs QuickJS (value:false).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:12:41.954Z"
+    },
+    {
+      "title": "%TypedArray%.prototype.subarray throws on an out-of-bounds source instead of treating its length as 0",
+      "specClauseId": "sec-%typedarray%.prototype.subarray",
+      "specStepQuote": "If IsTypedArrayOutOfBounds(_sourceRecord_) is true, then",
+      "implFile": "quickjs.c",
+      "implLine": 61652,
+      "implLineEnd": 61654,
+      "hypothesis": "js_typed_array_subarray calls js_typed_array_get_buffer, which throws a TypeError when typed_array_is_oob(p). The spec never throws for an out-of-bounds receiver here: it sets sourceLength to 0 and produces a zero-length view on the same buffer.",
+      "probeJs": "const ab = new ArrayBuffer(16, { maxByteLength: 16 }); const ta = new Uint8Array(ab, 0, 8); ab.resize(4); try { return ta.subarray().length; } catch (e) { return e.constructor.name; }",
+      "severity": "medium",
+      "id": "typedarray-rab-5",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "%TypedArray%.prototype.subarray ( _start_, _end_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-%typedarray%.prototype.subarray\" title=\"%TypedArray%.prototype.subarray ( _start_, _end_ )\">>>\n%TypedArray%.prototype.subarray ( _start_, _end_ )\nBy default this method returns a new _TypedArray_ whose element type is the element type of this _TypedArray_ and whose ArrayBuffer is the ArrayBuffer of this _TypedArray_, referencing the elements in the interval from _start_ (inclusive) to _end_ (exclusive). If either _start_ or _end_ is negative, it refers to an index from the end of the array, as opposed to from the beginning. Overriding the *\"constructor\"* property of this _TypedArray_, or the %Symbol.species% property of that constructor, can change the behaviour of this method.\nIt performs the following steps when called:\n1. Let _obj_ be the *this* value.\n1. Perform ? RequireInternalSlot(_obj_, [[TypedArrayName]]).\n1. Assert: _obj_ has a [[ViewedArrayBuffer]] internal slot.\n1. Let _buffer_ be _obj_.[[ViewedArrayBuffer]].\n1. Let _sourceRecord_ be MakeTypedArrayWithBufferWitnessRecord(_obj_, ~seq-cst~).\n1. If IsTypedArrayOutOfBounds(_sourceRecord_) is *true*, then\n1. Let _sourceLength_ be 0.\n1. Else,\n1. Let _sourceLength_ be TypedArrayLength(_sourceRecord_).\n1. Let _startIndex_ be ? ToClampedIndex(_start_, _sourceLength_).\n1. Let _elementSize_ be TypedArrayElementSize(_obj_).\n1. Let _sourceByteOffset_ be _obj_.[[ByteOffset]].\n1. Let _beginByteOffset_ be _sourceByteOffset_ + (_startIndex_ × _elementSize_).\n1. If _obj_.[[ArrayLength]] is ~auto~ and _end_ is *undefined*, then\n1. Return ? TypedArraySpeciesCreate(_obj_, « _buffer_, 𝔽(_beginByteOffset_) »).\n1. If _end_ is *undefined*, let _endIndex_ be _sourceLength_; else let _endIndex_ be ? ToClampedIndex(_end_, _sourceLength_).\n1. Let _newLength_ be max(_endIndex_ - _startIndex_, 0).\n1. Return ? TypedArraySpeciesCreate(_obj_, « _buffer_, 𝔽(_beginByteOffset_), 𝔽(_newLength_) »).",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   61644 |             goto exception;\n   61645 |     }\n   61646 |     count = max_int(final - start, 0);\n   61647 |     ta = p->u.typed_array;\n   61648 |     shift = typed_array_size_log2(p->class_id);\n   61649 |     // [[ByteOffset]] survives detach and resize; TypedArraySpeciesCreate\n   61650 |     // validates it\n   61651 |     offset = ta->offset + (start << shift);\n>> 61652 |     ta_buffer = js_typed_array_get_buffer(ctx, this_val);\n   61653 |     if (JS_IsException(ta_buffer))\n   61654 |         goto exception;\n   61655 |     args[0] = this_val;\n   61656 |     args[1] = safe_const(ta_buffer);\n   61657 |     args[2] = safe_const(js_int32(offset));\n   61658 |     args[3] = safe_const(js_int32(count));\n   61659 |     // result is length-tracking if source TA is and no explicit end is given;\n   61660 |     // the constructor is then called without a length argument"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "0",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "0",
+          "durationMs": 66,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "0",
+          "durationMs": 29,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "0",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "REFUTED",
+      "verdictReason": "QuickJS matches unanimous 3-oracle consensus (value:0).",
+      "novelty": "UNCLASSIFIED",
+      "verifiedAt": "2026-12-16T10:12:42.027Z"
+    },
+    {
+      "title": "%TypedArray%.prototype.set interleaves reads and writes when source and target share a buffer but have different element types",
+      "specClauseId": "sec-settypedarrayfromtypedarray",
+      "specStepQuote": "If SameValue(_sourceBuffer_, _targetBuffer_) is *true* or _sameSharedArrayBuffer_ is *true*, then",
+      "implFile": "quickjs.c",
+      "implLine": 60502,
+      "implLineEnd": 60527,
+      "hypothesis": "js_typed_array_set_internal only special-cases identical class ids (memmove); when the same ArrayBuffer is viewed with different element types it falls through to a loop that Gets element i and immediately Sets element i, so later reads observe earlier writes. The spec clones the source buffer first and then copies element by element.",
+      "probeJs": "const ab = new ArrayBuffer(8); const dst = new Uint16Array(ab); const src = new Uint8Array(ab, 0, 4); src.set([1, 2, 3, 4]); dst.set(src); return [dst[0], dst[1], dst[2], dst[3]];",
+      "severity": "high",
+      "id": "typedarray-rab-6",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "sec-settypedarrayfromtypedarray",
+        "specExcerpt": "<<<CLAUSE id=\"sec-settypedarrayfromtypedarray\" title=\"sec-settypedarrayfromtypedarray\">>>\nSetTypedArrayFromTypedArray (\n_target_: a TypedArray,\n_targetOffset_: a non-negative integer or +&infin;,\n_source_: a TypedArray,\n): either a normal completion containing ~unused~ or a throw completion\ndescription\nIt sets multiple values in _target_, starting at index _targetOffset_, reading the values from _source_.\n1. Let _targetBuffer_ be _target_.[[ViewedArrayBuffer]].\n1. Let _targetRecord_ be ? ValidateTypedArrayBounds(_target_, ~seq-cst~).\n1. Let _targetLength_ be TypedArrayLength(_targetRecord_).\n1. Let _sourceBuffer_ be _source_.[[ViewedArrayBuffer]].\n1. Let _sourceRecord_ be ? ValidateTypedArrayBounds(_source_, ~seq-cst~).\n1. Let _sourceLength_ be TypedArrayLength(_sourceRecord_).\n1. Let _targetType_ be TypedArrayElementType(_target_).\n1. Let _targetElementSize_ be TypedArrayElementSize(_target_).\n1. Let _targetByteOffset_ be _target_.[[ByteOffset]].\n1. Let _sourceType_ be TypedArrayElementType(_source_).\n1. Let _sourceElementSize_ be TypedArrayElementSize(_source_).\n1. Let _sourceByteOffset_ be _source_.[[ByteOffset]].\n1. If _targetOffset_ = +∞, throw a *RangeError* exception.\n1. If _sourceLength_ + _targetOffset_ > _targetLength_, throw a *RangeError* exception.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   60494 | \n   60495 |         /* copying between typed objects */\n   60496 |         if (src_p->class_id == p->class_id) {\n   60497 |             /* same type, use memmove */\n   60498 |             memmove(dest_abuf->data + dest_ta->offset + (offset << shift),\n   60499 |                     src_abuf->data + src_ta->offset, src_len << shift);\n   60500 |             goto done;\n   60501 |         }\n>> 60502 |         if (dest_abuf->data == src_abuf->data) {\n   60503 |             /* copying between the same buffer using different types of mappings\n   60504 |                would require a temporary buffer */\n   60505 |         }\n   60506 |         /* otherwise, default behavior is slow but correct */\n   60507 |     } else {\n   60508 |         // can change |dst| as a side effect; per spec,\n   60509 |         // perform the range check against its old length\n   60510 |         if (js_get_length64(ctx, &src_len, src_obj))"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[1,0,0,0]",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[1,2,3,4]",
+          "durationMs": 72,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[1,2,3,4]",
+          "durationMs": 28,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[1,2,3,4]",
+          "durationMs": 7,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:[1,2,3,4]) vs QuickJS (value:[1,0,0,0]).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:12:42.108Z"
+    },
+    {
+      "title": "ArrayBuffer.prototype.slice throws instead of copying the still-valid prefix when the source shrinks during species construction",
+      "specClauseId": "sec-arraybuffer.prototype.slice",
+      "specStepQuote": "Let _maxCount_ be _currentLength_ - _first_.",
+      "implFile": "quickjs.c",
+      "implLine": 60199,
+      "implLineEnd": 60204,
+      "hypothesis": "After the species constructor has run (and possibly resized the source), js_array_buffer_slice tests `abuf->byte_length < start + new_len` and throws a TypeError. ECMA-262 instead recomputes currentLength, lets maxCount be currentLength - first, and copies min(newLen, maxCount) bytes when maxCount > 0.",
+      "probeJs": "const ab = new ArrayBuffer(16, { maxByteLength: 16 }); new Uint8Array(ab).set([1,2,3,4,5,6,7,8]); class EvilAB extends ArrayBuffer { constructor(len) { super(len); ab.resize(4); } } ab.constructor = EvilAB; try { return ab.slice(0, 8).byteLength; } catch (e) { return e.constructor.name; }",
+      "severity": "high",
+      "id": "typedarray-rab-7",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "ArrayBuffer.prototype.slice ( _start_, _end_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-arraybuffer.prototype.slice\" title=\"ArrayBuffer.prototype.slice ( _start_, _end_ )\">>>\nArrayBuffer.prototype.slice ( _start_, _end_ )\nThis method performs the following steps when called:\n1. Let _obj_ be the *this* value.\n1. Perform ? RequireInternalSlot(_obj_, [[ArrayBufferData]]).\n1. If IsSharedArrayBuffer(_obj_) is *true*, throw a *TypeError* exception.\n1. If IsDetachedBuffer(_obj_) is *true*, throw a *TypeError* exception.\n1. Let _length_ be _obj_.[[ArrayBufferByteLength]].\n1. Let _first_ be ? ToClampedIndex(_start_, _length_).\n1. If _end_ is *undefined*, let _final_ be _length_; else let _final_ be ? ToClampedIndex(_end_, _length_).\n1. Let _newLength_ be max(_final_ - _first_, 0).\n1. Let _ctor_ be ? SpeciesConstructor(_obj_, %ArrayBuffer%).\n1. Let _new_ be ? Construct(_ctor_, « 𝔽(_newLength_) »).\n1. Perform ? RequireInternalSlot(_new_, [[ArrayBufferData]]).\n1. If IsSharedArrayBuffer(_new_) is *true*, throw a *TypeError* exception.\n1. If IsDetachedBuffer(_new_) is *true*, throw a *TypeError* exception.\n1. If SameValue(_new_, _obj_) is *true*, throw a *TypeError* exception.\n1. If _new_.[[ArrayBufferByteLength]] < _newLength_, throw a *TypeError* exception.\n1. NOTE: Side-effects of the above steps may have detached or resized _obj_.\n1. If IsDetachedBuffer(_obj_) is *true*, throw a *TypeError* exception.\n1. Let _fromBlock_ be _obj_.[[ArrayBufferData]].\n1. Let _toBlock_ be _new_.[[ArrayBufferData]].",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   60191 |         JS_ThrowTypeError(ctx, \"new ArrayBuffer is too small\");\n   60192 |         goto fail;\n   60193 |     }\n   60194 |     /* must test again because of side effects */\n   60195 |     if (abuf->detached) {\n   60196 |         JS_ThrowTypeErrorDetachedArrayBuffer(ctx);\n   60197 |         goto fail;\n   60198 |     }\n>> 60199 |     if (abuf->byte_length < start + new_len) {\n   60200 |         if (immutable)\n   60201 |             JS_ThrowRangeError(ctx, \"invalid array buffer length\");\n   60202 |         else\n   60203 |             JS_ThrowTypeErrorDetachedArrayBuffer(ctx);\n   60204 |         goto fail;\n   60205 |     }\n   60206 |     memcpy(new_abuf->data, abuf->data + start, new_len);\n   60207 |     new_abuf->immutable = immutable;"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "\"TypeError\"",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "8",
+          "durationMs": 72,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "8",
+          "durationMs": 28,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "8",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:8) vs QuickJS (value:\"TypeError\").",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:12:42.191Z"
+    },
+    {
+      "title": "%TypedArray%.prototype.with coerces index and value before validating the receiver",
+      "specClauseId": "sec-%typedarray%.prototype.with",
+      "specStepQuote": "Let _taRecord_ be ? ValidateTypedArray(_obj_, ~seq-cst~).",
+      "implFile": "quickjs.c",
+      "implLine": 60607,
+      "implLineEnd": 60625,
+      "hypothesis": "js_typed_array_with uses get_typed_array (which only checks the class) and then coerces argv[0] and argv[1] before checking typed_array_is_oob. The spec calls ValidateTypedArray first, so for an out-of-bounds receiver it must throw TypeError without running any user coercion code.",
+      "probeJs": "const ab = new ArrayBuffer(16, { maxByteLength: 16 }); const ta = new Uint8Array(ab, 0, 8); ab.resize(4); let count = 0; try { ta.with({ valueOf() { count++; return 0; } }, { valueOf() { count++; return 0; } }); } catch (e) {} return count;",
+      "severity": "medium",
+      "id": "typedarray-rab-8",
+      "sweepId": "typedarray-rab",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "%TypedArray%.prototype.with ( _index_, _value_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-%typedarray%.prototype.with\" title=\"%TypedArray%.prototype.with ( _index_, _value_ )\">>>\n%TypedArray%.prototype.with ( _index_, _value_ )\nThis method performs the following steps when called:\n1. Let _obj_ be the *this* value.\n1. Let _taRecord_ be ? ValidateTypedArray(_obj_, ~seq-cst~).\n1. Let _length_ be TypedArrayLength(_taRecord_).\n1. Let _actualIndex_ be ? ToAbsoluteIndex(_index_, _length_).\n1. If _obj_.[[ContentType]] is ~bigint~, let _numericValue_ be ? ToBigInt(_value_).\n1. Else, let _numericValue_ be ? ToNumber(_value_).\n1. If IsValidIntegerIndex(_obj_, 𝔽(_actualIndex_)) is *false*, throw a *RangeError* exception.\n1. Let _resultArray_ be ? TypedArrayCreateSameType(_obj_, _length_).\n1. Let _k_ be 0.\n1. Repeat, while _k_ < _length_,\n1. If _k_ = _actualIndex_, let _fromValue_ be _numericValue_.\n1. Else, let _fromValue_ be TypedArrayGetElement(_obj_, 𝔽(_k_)).\n1. NOTE: _fromValue_ may be *undefined* if either _index_ or _value_ is an object that runs code when coerced to a Number or a BigInt and that code shrinks the buffer backing _obj_.\n1. Perform ? <emu-meta suppress-effects=\"user-code\">TypedArraySetElement(_resultArray_, 𝔽(_k_), _fromValue_)</emu-meta>.\n1. Set _k_ to _k_ + 1.\n1. Return _resultArray_.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   60599 |     int64_t idx;\n   60600 |     uint32_t len, newlen, copy_len;\n   60601 |     int size_log2;\n   60602 | \n   60603 |     p = get_typed_array(ctx, this_val);\n   60604 |     if (!p)\n   60605 |         return JS_EXCEPTION;\n   60606 | \n>> 60607 |     len = p->u.array.count;\n   60608 |     if (JS_ToInt64Sat(ctx, &idx, argv[0]))\n   60609 |         return JS_EXCEPTION;\n   60610 |     /* resolve negative index using original length (spec step 5-6) */\n   60611 |     if (idx < 0)\n   60612 |         idx = len + idx;\n   60613 | \n   60614 |     if (p->class_id == JS_CLASS_BIG_INT64_ARRAY || p->class_id == JS_CLASS_BIG_UINT64_ARRAY) {\n   60615 |         val = JS_ToBigInt(ctx, argv[1]);"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "2",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "0",
+          "durationMs": 71,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "0",
+          "durationMs": 28,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "0",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:0) vs QuickJS (value:2).",
+      "novelty": "KNOWN_TEST262",
+      "matchedTest262": [
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/index-coercion-shrinks.js:12: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)",
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/index-coercion-shrinks.js:12: strict mode: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)",
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/value-coercion-shrinks.js:12: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)",
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/value-coercion-shrinks.js:12: strict mode: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)"
+      ],
+      "verifiedAt": "2026-12-16T10:12:42.270Z"
+    },
+    {
+      "title": "String.prototype.matchAll reads %Symbol.matchAll% before the IsRegExp/flags check",
+      "specClauseId": "sec-string.prototype.matchall",
+      "specStepQuote": "If ? ToString(_flags_) does not contain *\"g\"*, throw a *TypeError* exception.",
+      "implFile": "quickjs.c",
+      "implLine": 47935,
+      "implLineEnd": 47943,
+      "hypothesis": "ECMA-262 first performs IsRegExp, reads `flags` and rejects non-global regexps, and only then does GetMethod(regexpOrPattern, %Symbol.matchAll%). js_string_match instead fetches %Symbol.matchAll% first (line 47935) and calls check_regexp_g_flag only afterwards, so the observable order of the `flags` and `[Symbol.matchAll]` gets is reversed.",
+      "probeJs": "const log = [];\nconst obj = {\n  get [Symbol.match]() { log.push(\"match\"); return true; },\n  get flags() { log.push(\"flags\"); return \"g\"; },\n  get [Symbol.matchAll]() { log.push(\"matchAll\"); return function () { return \"ok\"; }; },\n};\nconst r = \"x\".matchAll(obj);\nreturn [r, log];",
+      "severity": "medium",
+      "id": "regexp-unicode-string-1",
+      "sweepId": "regexp-unicode-string",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "String.prototype.matchAll ( _regexpOrPattern_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-string.prototype.matchall\" title=\"String.prototype.matchAll ( _regexpOrPattern_ )\">>>\nString.prototype.matchAll ( _regexpOrPattern_ )\nThis method performs a regular expression match of the String representing the *this* value against _regexpOrPattern_ and returns an iterator that yields match results. Each match result is an Array containing the matched portion of the String as the first element, followed by the portions matched by any capturing groups. If the regular expression never matches, the returned iterator does not yield any match results.\nIt performs the following steps when called:\n1. Let _thisValue_ be the *this* value.\n1. Perform ? RequireObjectCoercible(_thisValue_).\n1. If _regexpOrPattern_ is an Object, then\n1. Let _isRegexp_ be ? IsRegExp(_regexpOrPattern_).\n1. If _isRegexp_ is *true*, then\n1. Let _flags_ be ? Get(_regexpOrPattern_, *\"flags\"*).\n1. Perform ? RequireObjectCoercible(_flags_).\n1. If ? ToString(_flags_) does not contain *\"g\"*, throw a *TypeError* exception.\n1. Let _matcher_ be ? GetMethod(_regexpOrPattern_, %Symbol.matchAll%).\n1. If _matcher_ is not *undefined*, then\n1. Return ? Call(_matcher_, _regexpOrPattern_, « _thisValue_ »).\n1. Let _string_ be ? ToString(_thisValue_).\n1. Let _regexp_ be ? RegExpCreate(_regexpOrPattern_, *\"g\"*).\n1. Return ? Invoke(_regexp_, %Symbol.matchAll%, « _string_ »).\nThis method is intentionally generic, it does not require that its *this* value be a String object. Therefore, it can be transferred to other kinds of objects for use as a method.\nSimilarly to `String.prototype.split`, `String.prototype.matchAll` is designed to typically act without mutating its inputs.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   47927 |     JSValueConst O = this_val, regexp = argv[0], args[2];\n   47928 |     JSValue matcher, S, rx, result, str;\n   47929 |     int args_len;\n   47930 | \n   47931 |     if (JS_IsUndefined(O) || JS_IsNull(O))\n   47932 |         return JS_ThrowTypeError(ctx, \"cannot convert to object\");\n   47933 | \n   47934 |     if (JS_IsObject(regexp)) {\n>> 47935 |         matcher = JS_GetProperty(ctx, regexp, atom);\n   47936 |         if (JS_IsException(matcher))\n   47937 |             return JS_EXCEPTION;\n   47938 |         if (atom == JS_ATOM_Symbol_matchAll) {\n   47939 |             if (check_regexp_g_flag(ctx, regexp) < 0) {\n   47940 |                 JS_FreeValue(ctx, matcher);\n   47941 |                 return JS_EXCEPTION;\n   47942 |             }\n   47943 |         }"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[\"ok\",[\"matchAll\",\"match\",\"flags\"]]",
+          "durationMs": 9,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[\"ok\",[\"match\",\"flags\",\"matchAll\"]]",
+          "durationMs": 119,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[\"ok\",[\"match\",\"flags\",\"matchAll\"]]",
+          "durationMs": 48,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[\"ok\",[\"match\",\"flags\",\"matchAll\"]]",
+          "durationMs": 26,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:[\"ok\",[\"match\",\"flags\",\"matchAll\"]]) vs QuickJS (value:[\"ok\",[\"matchAll\",\"match\",\"flags\"]]).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T11:00:28.737Z"
+    },
+    {
+      "title": "RegExp.escape iterates UTF-16 code units, escaping surrogate pairs separately",
+      "specClauseId": "sec-regexp.escape",
+      "specStepQuote": "Let _codePointList_ be StringToCodePoints(_string_).",
+      "implFile": "quickjs.c",
+      "implLine": 50057,
+      "implLineEnd": 50087,
+      "hypothesis": "The C loop runs over `p->len` code units (line 50057-50058) instead of code points, so both halves of a surrogate pair hit the is_surrogate branch at line 50082 and are emitted as \\uXXXX escapes. ECMA-262 only escapes code points that have 'the same numeric value as a leading surrogate or trailing surrogate', i.e. unpaired surrogates; a paired astral code point must be returned unchanged by UTF16EncodeCodePoint.",
+      "probeJs": "const s = RegExp.escape(String.fromCodePoint(0x1F600));\nreturn [s.length, s];",
+      "severity": "medium",
+      "id": "regexp-unicode-string-2",
+      "sweepId": "regexp-unicode-string",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "RegExp.escape ( _string_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-regexp.escape\" title=\"RegExp.escape ( _string_ )\">>>\nRegExp.escape ( _string_ )\nThis function returns a copy of _string_ in which characters that are potentially special in a regular expression |Pattern| have been replaced by equivalent escape sequences.\nIt performs the following steps when called:\n1. If _string_ is not a String, throw a *TypeError* exception.\n1. Let _escaped_ be the empty String.\n1. Let _codePointList_ be StringToCodePoints(_string_).\n1. For each code point _codePoint_ of _codePointList_, do\n1. If _escaped_ is the empty String and _codePoint_ is matched by either |DecimalDigit| or |AsciiLetter|, then\n1. NOTE: Escaping a leading digit ensures that output corresponds with pattern text which may be used after a `\\0` character escape or a |DecimalEscape| such as `\\1` and still match _string_ rather than be interpreted as an extension of the preceding escape sequence. Escaping a leading ASCII letter does the same for the context after `\\c`.\n1. Let _numericValue_ be the numeric value of _codePoint_.\n1. Let _hex_ be Number::toString(𝔽(_numericValue_), 16).\n1. Assert: The length of _hex_ is 2.\n1. Set _escaped_ to the string-concatenation of the code unit 0x005C (REVERSE SOLIDUS), *\"x\"*, and _hex_.\n1. Else,\n1. Set _escaped_ to the string-concatenation of _escaped_ and EncodeForRegExpEscape(_codePoint_).\n1. Return _escaped_.\nDespite having similar names, EscapeRegExpPattern and `RegExp.escape` do not perform similar actions. The former escapes a pattern for representation as a string, while this function escapes a string for representation inside a pattern.\n<<<CLAUSE id=\"sec-encodeforregexpescape\" title=\"sec-encodeforregexpescape\">>>\nEncodeForRegExpEscape (\n_codePoint_: a code point,\n): a String",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   50049 |         str = js_linearize_string_rope(ctx, argv[0]);\n   50050 |         if (JS_IsException(str))\n   50051 |             return JS_EXCEPTION;\n   50052 |     } else {\n   50053 |         str = js_dup(argv[0]);\n   50054 |     }\n   50055 |     p = JS_VALUE_GET_STRING(str);\n   50056 |     string_buffer_init2(ctx, b, 0, p->is_wide_char);\n>> 50057 |     for (i = 0; i < p->len; i++) {\n   50058 |         c = p->is_wide_char ? (uint32_t)str16(p)[i] : (uint32_t)str8(p)[i];\n   50059 |         if (c < 33) {\n   50060 |             if (c >= 9 && c <= 13) {\n   50061 |                 string_buffer_putc8(b, '\\\\');\n   50062 |                 string_buffer_putc8(b, \"tnvfr\"[c - 9]);\n   50063 |             } else {\n   50064 |                 goto hex2;\n   50065 |             }"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[12,\"\\\\ud83d\\\\ude00\"]",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[2,\"😀\"]",
+          "durationMs": 71,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[2,\"😀\"]",
+          "durationMs": 32,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[2,\"😀\"]",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:[2,\"😀\"]) vs QuickJS (value:[12,\"\\\\ud83d\\\\ude00\"]).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T11:00:28.816Z"
+    },
+    {
+      "title": "RegExp.prototype.test does not ToString its argument before RegExpExec",
+      "specClauseId": "sec-regexp.prototype.test",
+      "specStepQuote": "Set _string_ to ? ToString(_string_).",
+      "implFile": "quickjs.c",
+      "implLine": 50452,
+      "implLineEnd": 50452,
+      "hypothesis": "js_regexp_test passes argv[0] unconverted to JS_RegExpExec (line 50452), whereas ECMA-262 converts the argument with ToString before calling RegExpExec. When 'exec' is user code (here an own function), it therefore observes the raw Number 123 instead of the String \"123\".",
+      "probeJs": "let seen;\nconst re = /x/;\nre.exec = function (s) { seen = typeof s; return null; };\nre.test(123);\nreturn seen;",
+      "severity": "medium",
+      "id": "regexp-unicode-string-3",
+      "sweepId": "regexp-unicode-string",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "RegExp.prototype.test ( _string_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-regexp.prototype.test\" title=\"RegExp.prototype.test ( _string_ )\">>>\nRegExp.prototype.test ( _string_ )\nThis method performs the following steps when called:\n1. Let _regexp_ be the *this* value.\n1. If _regexp_ is not an Object, throw a *TypeError* exception.\n1. Set _string_ to ? ToString(_string_).\n1. Let _match_ be ? RegExpExec(_regexp_, _string_).\n1. If _match_ is *null*, return *false*.\n1. Return *true*.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   50444 | }\n   50445 | \n   50446 | static JSValue js_regexp_test(JSContext *ctx, JSValueConst this_val,\n   50447 |                               int argc, JSValueConst *argv)\n   50448 | {\n   50449 |     JSValue val;\n   50450 |     bool ret;\n   50451 | \n>> 50452 |     val = JS_RegExpExec(ctx, this_val, argv[0]);\n   50453 |     if (JS_IsException(val))\n   50454 |         return JS_EXCEPTION;\n   50455 |     ret = !JS_IsNull(val);\n   50456 |     JS_FreeValue(ctx, val);\n   50457 |     return js_bool(ret);\n   50458 | }\n   50459 | \n   50460 | static JSValue js_regexp_Symbol_match(JSContext *ctx, JSValueConst this_val,"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "\"number\"",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "\"string\"",
+          "durationMs": 70,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "\"string\"",
+          "durationMs": 30,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "\"string\"",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:\"string\") vs QuickJS (value:\"number\").",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T11:00:28.894Z"
+    },
+    {
+      "title": "CreateHTML coerces the attribute value with RequireObjectCoercible instead of ToString",
+      "specClauseId": "sec-createhtml",
+      "specStepQuote": "Let _attrValueString_ be ? ToString(_attrValue_).",
+      "implFile": "quickjs.c",
+      "implLine": 48865,
+      "implLineEnd": 48865,
+      "hypothesis": "js_string_CreateHTML calls JS_ToStringCheckObject on argv[0] (line 48865), which throws a TypeError for undefined/null. CreateHTML specifies plain ToString for the attribute value, so String.prototype.anchor() with no argument must yield '<a name=\"undefined\">x</a>' (and anchor(null) '<a name=\"null\">x</a>') instead of throwing.",
+      "probeJs": "try { return \"x\".anchor(undefined); } catch (e) { return \"threw \" + e.name; }",
+      "severity": "medium",
+      "id": "regexp-unicode-string-4",
+      "sweepId": "regexp-unicode-string",
+      "citation": {
+        "clauseFound": false,
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   48857 |     if (defs[magic].attr) {\n   48858 |         // r += \" \" + attr + \"=\\\"\" + value + \"\\\"\";\n   48859 |         JSValue value;\n   48860 |         int i;\n   48861 | \n   48862 |         string_buffer_putc8(b, ' ');\n   48863 |         string_buffer_puts8(b, defs[magic].attr);\n   48864 |         string_buffer_puts8(b, \"=\\\"\");\n>> 48865 |         value = JS_ToStringCheckObject(ctx, argv[0]);\n   48866 |         if (JS_IsException(value)) {\n   48867 |             JS_FreeValue(ctx, str);\n   48868 |             string_buffer_free(b);\n   48869 |             return JS_EXCEPTION;\n   48870 |         }\n   48871 |         p = JS_VALUE_GET_STRING(value);\n   48872 |         for (i = 0; i < p->len; i++) {\n   48873 |             int c = string_get(p, i);"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "\"threw TypeError\"",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "\"threw TypeError\"",
+          "durationMs": 65,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "\"<a name=\\\"undefined\\\">x</a>\"",
+          "durationMs": 28,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "\"<a name=\\\"undefined\\\">x</a>\"",
+          "durationMs": 5,
+          "exitCode": 0
+        }
+      },
+      "verdict": "INVALID_CITATION",
+      "verdictReason": "Rejected citation: spec clause \"sec-createhtml\" not found in ECMA-262.",
+      "novelty": "UNCLASSIFIED",
+      "verifiedAt": "2026-12-16T11:00:28.962Z"
+    },
+    {
+      "title": "String.prototype.match builds its RegExp with the RegExp constructor instead of RegExpCreate",
+      "specClauseId": "sec-string.prototype.match",
+      "specStepQuote": "Let _regexp_ be ? RegExpCreate(_regexpOrPattern_, *undefined*).",
+      "implFile": "quickjs.c",
+      "implLine": 47960,
+      "implLineEnd": 47960,
+      "hypothesis": "RegExpCreate is defined via RegExpInitialize, whose step 2 is ToString(pattern); for a RegExp object whose %Symbol.match% is null (so the matcher fast path is skipped) the pattern becomes \"/x/\". quickjs calls JS_CallConstructor(ctx->regexp_ctor, ...) at line 47960, and js_regexp_constructor (line 49749) copies the [[RegExpMatcher]] of a real RegExp even though IsRegExp returned false, so it matches \"x\" instead of \"/x/\".",
+      "probeJs": "const re = /x/;\nre[Symbol.match] = null;\nreturn \"x\".match(re);",
+      "severity": "medium",
+      "id": "regexp-unicode-string-5",
+      "sweepId": "regexp-unicode-string",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "String.prototype.match ( _regexpOrPattern_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-string.prototype.match\" title=\"String.prototype.match ( _regexpOrPattern_ )\">>>\nString.prototype.match ( _regexpOrPattern_ )\nThis method performs the following steps when called:\n1. Let _thisValue_ be the *this* value.\n1. Perform ? RequireObjectCoercible(_thisValue_).\n1. If _regexpOrPattern_ is an Object, then\n1. Let _matcher_ be ? GetMethod(_regexpOrPattern_, %Symbol.match%).\n1. If _matcher_ is not *undefined*, then\n1. Return ? Call(_matcher_, _regexpOrPattern_, « _thisValue_ »).\n1. Let _string_ be ? ToString(_thisValue_).\n1. Let _regexp_ be ? RegExpCreate(_regexpOrPattern_, *undefined*).\n1. Return ? Invoke(_regexp_, %Symbol.match%, « _string_ »).\nThis method is intentionally generic; it does not require that its *this* value be a String object. Therefore, it can be transferred to other kinds of objects for use as a method.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   47952 |     args[0] = regexp;\n   47953 |     str = JS_UNDEFINED;\n   47954 |     if (atom == JS_ATOM_Symbol_matchAll) {\n   47955 |         str = js_new_string8(ctx, \"g\");\n   47956 |         if (JS_IsException(str))\n   47957 |             goto fail;\n   47958 |         args[args_len++] = str;\n   47959 |     }\n>> 47960 |     rx = JS_CallConstructor(ctx, ctx->regexp_ctor, args_len, args);\n   47961 |     JS_FreeValue(ctx, str);\n   47962 |     if (JS_IsException(rx)) {\n   47963 |     fail:\n   47964 |         JS_FreeValue(ctx, S);\n   47965 |         return JS_EXCEPTION;\n   47966 |     }\n   47967 |     result = JS_InvokeFree(ctx, rx, atom, 1, vc(&S));\n   47968 |     JS_FreeValue(ctx, S);"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[\"x\"]",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "null",
+          "durationMs": 68,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "null",
+          "durationMs": 29,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "null",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:null) vs QuickJS (value:[\"x\"]).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T11:00:29.038Z"
+    },
+    {
+      "title": "Array.prototype.find/findIndex/findLast/findLastIndex pass the raw `this` value instead of ToObject(this) as the third callback argument",
+      "specClauseId": "sec-findviapredicate",
+      "specStepQuote": "testResult = ? Call(predicate, thisArg, « kValue, 𝔽(k), obj »)",
+      "implFile": "quickjs.c",
+      "implLine": 44394,
+      "implLineEnd": 44395,
+      "hypothesis": "js_array_find() converts the receiver with JS_ToObject() into `obj` but passes the original `this_val` (which may be a primitive, e.g. a string) as the third argument to the predicate. FindViaPredicate requires the object `obj` on which Get was performed, so for primitive receivers the callback observes a primitive instead of the wrapper object.",
+      "probeJs": "const types = []; [].find.call('ab', function (v, i, o) { types.push(typeof o); return false; }); return types;",
+      "severity": "medium",
+      "id": "collections-builtins-1",
+      "sweepId": "collections-builtins",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "sec-findviapredicate",
+        "specExcerpt": "<<<CLAUSE id=\"sec-findviapredicate\" title=\"sec-findviapredicate\">>>\nFindViaPredicate (\n_obj_: an Object,\n_length_: a non-negative integer,\n_direction_: ~ascending~ or ~descending~,\n_predicate_: an ECMAScript language value,\n_thisArg_: an ECMAScript language value,\n): either a normal completion containing a Record with fields [[Index]] (an integral Number) and [[Value]] (an ECMAScript language value) or a throw completion\ndescription\n_obj_ should be an array-like object or a TypedArray. This operation calls _predicate_ once for each element of _obj_, in either ascending index order or descending index order (as indicated by _direction_), until it finds one where _predicate_ returns a value that coerces to *true*. At that point, this operation returns a Record that gives the index and value of the element found. If no such element is found, this operation returns a Record that specifies *-1*𝔽 for the index and *undefined* for the value.\n_predicate_ should be a function. When called for an element of the array, it is passed three arguments: the value of the element, the index of the element, and the object being traversed. Its return value will be coerced to a Boolean value.\n_thisArg_ will be used as the *this* value for each invocation of _predicate_.\nThis operation does not directly mutate the object on which it is called, but the object may be mutated by the calls to _predicate_.\nThe range of elements processed is set before the first call to _predicate_, just before the traversal begins. Elements that are appended to the array after this will not be visited by _predicate_. If existing elements of the array are changed, their value as passed to _predicate_ will be the value at the time that this operation visits them. Elements that are deleted after traversal begins and before being visited are still visited and are either looked up from the prototype or are *undefined*.\n1. If IsCallable(_predicate_) is *false*, throw a *TypeError* exception.\n1. If _direction_ is ~ascending~, then\n1. Let _indices_ be a List of the integers in the interval from 0 (inclusive) to _length_ (exclusive), in ascending order.\n1. Else,\n1. Let _indices_ be a List of the integers in the interval from 0 (inclusive) to _length_ (exclusive), in descending order.\n1. For each integer _k_ of _indices_, do\n1. Let _propertyKey_ be ! ToString(𝔽(_k_)).\n1. NOTE: If _obj_ is a TypedArray, the following invocation of Get will return a normal completion.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   44386 |         if (js_poll_interrupts(ctx))\n   44387 |             goto exception;\n   44388 |         index_val = js_int64(k);\n   44389 |         val = JS_GetPropertyValue(ctx, obj, index_val);\n   44390 |         if (JS_IsException(val))\n   44391 |             goto exception;\n   44392 |         args[0] = val;\n   44393 |         args[1] = index_val;\n>> 44394 |         args[2] = this_val;\n   44395 |         res = JS_Call(ctx, func, this_arg, 3, args);\n   44396 |         if (JS_IsException(res))\n   44397 |             goto exception;\n   44398 |         if (JS_ToBoolFree(ctx, res)) {\n   44399 |             if (mode == ArrayFindIndex || mode == ArrayFindLastIndex) {\n   44400 |                 JS_FreeValue(ctx, val);\n   44401 |                 JS_FreeValue(ctx, obj);\n   44402 |                 return index_val;"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[\"string\",\"string\"]",
+          "durationMs": 11,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[\"object\",\"object\"]",
+          "durationMs": 115,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[\"object\",\"object\"]",
+          "durationMs": 45,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[\"object\",\"object\"]",
+          "durationMs": 25,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:[\"object\",\"object\"]) vs QuickJS (value:[\"string\",\"string\"]).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:40:59.515Z"
+    },
+    {
+      "title": "Map/WeakMap.prototype.getOrInsertComputed deletes and re-appends an entry inserted by the callback instead of updating it in place",
+      "specClauseId": "sec-map.prototype.getorinsertcomputed",
+      "specStepQuote": "If entry.[[Key]] is not empty and SameValue(entry.[[Key]], key) is true, then  Set entry.[[Value]] to value.  Return value.",
+      "implFile": "quickjs.c",
+      "implLine": 54056,
+      "implLineEnd": 54062,
+      "hypothesis": "After the callback runs, js_map_getOrInsert() finds an entry for the key and calls map_delete_record() on it, then map_add_record() appends a brand new record at the end of [[MapData]]. ECMA-262 step 8 requires updating the existing entry's [[Value]] in place, so the map's iteration order diverges when the callback inserted the key.",
+      "probeJs": "const m = new Map([['x', 1]]); const v = m.getOrInsertComputed('a', function (k) { m.set('a', 5); m.set('y', 2); return 42; }); return [[...m.keys()], v];",
+      "severity": "medium",
+      "id": "collections-builtins-2",
+      "sweepId": "collections-builtins",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "Map.prototype.getOrInsertComputed ( _key_, _callback_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-map.prototype.getorinsertcomputed\" title=\"Map.prototype.getOrInsertComputed ( _key_, _callback_ )\">>>\nMap.prototype.getOrInsertComputed ( _key_, _callback_ )\nThis method performs the following steps when called:\n1. Let _map_ be the *this* value.\n1. Perform ? RequireInternalSlot(_map_, [[MapData]]).\n1. If IsCallable(_callback_) is *false*, throw a *TypeError* exception.\n1. Set _key_ to CanonicalizeKeyedCollectionKey(_key_).\n1. For each Record { [[Key]], [[Value]] } _entry_ of _map_.[[MapData]], do\n1. If _entry_.[[Key]] is not ~empty~ and SameValue(_entry_.[[Key]], _key_) is *true*, return _entry_.[[Value]].\n1. Let _value_ be ? Call(_callback_, *undefined*, « _key_ »).\n1. NOTE: The Map may have been modified during execution of _callback_.\n1. For each Record { [[Key]], [[Value]] } _entry_ of _map_.[[MapData]], do\n1. If _entry_.[[Key]] is not ~empty~ and SameValue(_entry_.[[Key]], _key_) is *true*, then\n1. Set _entry_.[[Value]] to _value_.\n1. Return _value_.\n1. Let _entry_ be the Record { [[Key]]: _key_, [[Value]]: _value_ }.\n1. Append _entry_ to _map_.[[MapData]].\n1. Return _value_.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   54048 |         return JS_ThrowTypeError(ctx, \"invalid value used as WeakMap key\");\n   54049 |     h = map_hash_key(ctx, key);\n   54050 |     mr = map_find_record_hash(ctx, s, key, h);\n   54051 |     if (!mr) {\n   54052 |         if (computed) {\n   54053 |             value = JS_Call(ctx, argv[1], JS_UNDEFINED, 1, &key);\n   54054 |             if (JS_IsException(value))\n   54055 |                 return JS_EXCEPTION;\n>> 54056 |             mr = map_find_record_hash(ctx, s, key, h);\n   54057 |             if (mr)\n   54058 |                 map_delete_record(ctx->rt, s, mr);\n   54059 |         } else {\n   54060 |             value = js_dup(argv[1]);\n   54061 |         }\n   54062 |         mr = map_add_record(ctx, s, key, h);\n   54063 |         if (!mr) {\n   54064 |             JS_FreeValue(ctx, value);"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[[\"x\",\"y\",\"a\"],42]",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[[\"x\",\"a\",\"y\"],42]",
+          "durationMs": 79,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "m.getOrInsertComputed is not a function",
+          "durationMs": 30,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[[\"x\",\"a\",\"y\"],42]",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_SPEC_MAJORITY",
+      "verdictReason": "Spec oracle engine262 + JSC agree (value:[[\"x\",\"a\",\"y\"],42]) while QuickJS returned value:[[\"x\",\"y\",\"a\"],42].",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:40:59.603Z"
+    },
+    {
+      "title": "Array.from reads `items[Symbol.iterator]` twice (second read is the one actually used)",
+      "specClauseId": "sec-array.from",
+      "specStepQuote": "Let _usingIterator_ be ? GetMethod(_items_, %Symbol.iterator%).",
+      "implFile": "quickjs.c",
+      "implLine": 43513,
+      "implLineEnd": 43525,
+      "hypothesis": "js_array_from first fetches Symbol.iterator merely to test for undefined, discards it, and then calls js_for_of_start()/JS_GetIterator(), which fetches Symbol.iterator a second time and uses that value. The spec fetches the method exactly once and calls the very method it fetched, so an accessor with side effects observes two gets and a different method may be invoked.",
+      "probeJs": "let count = 0; const items = {}; Object.defineProperty(items, Symbol.iterator, { get() { count++; return function* () { yield 1; }; } }); const arr = Array.from(items); return [count, arr.length];",
+      "severity": "medium",
+      "id": "collections-builtins-3",
+      "sweepId": "collections-builtins",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "Array.from ( _items_ [ , _mapper_ [ , _thisArg_ ] ] )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-array.from\" title=\"Array.from ( _items_ [ , _mapper_ [ , _thisArg_ ] ] )\">>>\nArray.from ( _items_ [ , _mapper_ [ , _thisArg_ ] ] )\nThis function performs the following steps when called:\n1. Let _ctor_ be the *this* value.\n1. If _mapper_ is *undefined*, then\n1. Let _mapping_ be *false*.\n1. Else,\n1. If IsCallable(_mapper_) is *false*, throw a *TypeError* exception.\n1. Let _mapping_ be *true*.\n1. Let _usingIterator_ be ? GetMethod(_items_, %Symbol.iterator%).\n1. If _usingIterator_ is not *undefined*, then\n1. If IsConstructor(_ctor_) is *true*, then\n1. Let _array_ be ? Construct(_ctor_).\n1. Else,\n1. Let _array_ be ! ArrayCreate(0).\n1. Let _iteratorRecord_ be ? GetIteratorFromMethod(_items_, _usingIterator_).\n1. Let _k_ be 0.\n1. Repeat,\n1. If _k_ ≥ 253 - 1, then\n1. Let _error_ be ThrowCompletion(a newly created *TypeError* object).\n1. Return ? IteratorClose(_iteratorRecord_, _error_).\n1. Let _propertyKey_ be ! ToString(𝔽(_k_)).",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   43505 |         if (!JS_IsUndefined(mapfn)) {\n   43506 |             if (check_function(ctx, mapfn))\n   43507 |                 goto exception;\n   43508 |             mapping = 1;\n   43509 |             if (argc > 2)\n   43510 |                 this_arg = argv[2];\n   43511 |         }\n   43512 |     }\n>> 43513 |     iter = JS_GetProperty(ctx, items, JS_ATOM_Symbol_iterator);\n   43514 |     if (JS_IsException(iter))\n   43515 |         goto exception;\n   43516 |     if (!JS_IsUndefined(iter)) {\n   43517 |         JS_FreeValue(ctx, iter);\n   43518 |         if (JS_IsConstructor(ctx, this_val))\n   43519 |             r = JS_CallConstructor(ctx, this_val, 0, NULL);\n   43520 |         else\n   43521 |             r = JS_NewArray(ctx);"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[2,1]",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[1,1]",
+          "durationMs": 78,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[1,1]",
+          "durationMs": 34,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[1,1]",
+          "durationMs": 6,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:[1,1]) vs QuickJS (value:[2,1]).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:40:59.689Z"
+    },
+    {
+      "title": "Set.prototype.difference (other larger) builds the result through the Set constructor, invoking a user-modified Set.prototype.add",
+      "specClauseId": "sec-set.prototype.difference",
+      "specStepQuote": "Let _resultSetData_ be a copy of _set_.[[SetData]].",
+      "implFile": "quickjs.c",
+      "implLine": 54899,
+      "implLineEnd": 54899,
+      "hypothesis": "When the receiver is larger than `other`, js_set_difference creates the result with js_map_constructor(..., 1, &this_val, MAGIC_SET), which iterates the receiver and calls the (mutable) `add` method for each element before deleting the excluded ones. The specification creates OrdinaryObjectCreate(%Set.prototype%) and copies [[SetData]] directly, never calling `add`, so a patched add observes calls it must not.",
+      "probeJs": "const origAdd = Set.prototype.add; const log = []; Set.prototype.add = function (v) { log.push(v); return origAdd.call(this, v); }; try { const s = new Set([1, 2]); log.length = 0; const other = { size: 1, has: () => false, keys: () => [][Symbol.iterator]() }; const r = s.difference(other); return [log, [...r]]; } finally { Set.prototype.add = origAdd; }",
+      "severity": "medium",
+      "id": "collections-builtins-4",
+      "sweepId": "collections-builtins",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "Set.prototype.difference ( _other_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-set.prototype.difference\" title=\"Set.prototype.difference ( _other_ )\">>>\nSet.prototype.difference ( _other_ )\nThis method performs the following steps when called:\n1. Let _set_ be the *this* value.\n1. Perform ? RequireInternalSlot(_set_, [[SetData]]).\n1. Let _otherRecord_ be ? GetSetRecord(_other_).\n1. Let _resultSetData_ be a copy of _set_.[[SetData]].\n1. If SetDataSize(_set_.[[SetData]]) ≤ _otherRecord_.[[Size]], then\n1. Let _thisSize_ be the number of elements in _set_.[[SetData]].\n1. Let _index_ be 0.\n1. Repeat, while _index_ < _thisSize_,\n1. Let _entry_ be _resultSetData_[_index_].\n1. If _entry_ is not ~empty~, then\n1. Let _inOther_ be ToBoolean(? Call(_otherRecord_.[[Has]], _otherRecord_.[[SetObject]], « _entry_ »)).\n1. If _inOther_ is *true*, then\n1. Set _resultSetData_[_index_] to ~empty~.\n1. Set _index_ to _index_ + 1.\n1. Else,\n1. Let _keysIterator_ be ? GetIteratorFromMethod(_otherRecord_.[[SetObject]], _otherRecord_.[[Keys]]).\n1. Let _next_ be ~not-started~.\n1. Repeat, while _next_ is not ~done~,\n1. Set _next_ to ? IteratorStepValue(_keysIterator_).",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   54891 |     newset = JS_UNDEFINED;\n   54892 |     if (s->record_count > size) {\n   54893 |         iter = JS_Call(ctx, keys, setlike, 0, NULL);\n   54894 |         if (JS_IsException(iter))\n   54895 |             goto exception;\n   54896 |         next = JS_GetProperty(ctx, iter, JS_ATOM_next);\n   54897 |         if (JS_IsException(next))\n   54898 |             goto exception;\n>> 54899 |         newset = js_map_constructor(ctx, JS_UNDEFINED, 1, &this_val, MAGIC_SET);\n   54900 |         if (JS_IsException(newset))\n   54901 |             goto exception;\n   54902 |         t = JS_GetOpaque(newset, JS_CLASS_SET);\n   54903 |         for (;;) {\n   54904 |             item = JS_IteratorNext(ctx, iter, next, 0, NULL, &done);\n   54905 |             if (JS_IsException(item))\n   54906 |                 goto exception;\n   54907 |             if (done) // item is JS_UNDEFINED"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[[1,2],[1,2]]",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[[],[1,2]]",
+          "durationMs": 80,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[[],[1,2]]",
+          "durationMs": 33,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[[],[1,2]]",
+          "durationMs": 7,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:[[],[1,2]]) vs QuickJS (value:[[1,2],[1,2]]).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:40:59.777Z"
+    },
+    {
+      "title": "Map.groupBy/Object.groupBy call the callback with the global object as thisArg instead of undefined",
+      "specClauseId": "sec-groupby",
+      "specStepQuote": "Let _key_ be Completion(Call(_callback_, *undefined*, « _value_, 𝔽(_k_) »)).",
+      "implFile": "quickjs.c",
+      "implLine": 54221,
+      "implLineEnd": 54221,
+      "hypothesis": "js_map_groupBy (and js_object_groupBy at line 42069) invoke the callback with ctx->global_obj as the this value. For strict-mode callbacks this is observable: `this` is the global object instead of undefined as required by GroupBy.",
+      "probeJs": "const m = Map.groupBy([1], function () { 'use strict'; return this === undefined; }); return [...m.keys()][0];",
+      "severity": "medium",
+      "id": "collections-builtins-5",
+      "sweepId": "collections-builtins",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "sec-groupby",
+        "specExcerpt": "<<<CLAUSE id=\"sec-groupby\" title=\"sec-groupby\">>>\nGroupBy (\n_items_: an ECMAScript language value,\n_callback_: an ECMAScript language value,\n_keyCoercion_: ~property~ or ~collection~,\n): either a normal completion containing a List of Records with fields [[Key]] (an ECMAScript language value) and [[Elements]] (a List of ECMAScript language values), or a throw completion\n1. Perform ? RequireObjectCoercible(_items_).\n1. If IsCallable(_callback_) is *false*, throw a *TypeError* exception.\n1. Let _groups_ be a new empty List.\n1. Let _iteratorRecord_ be ? GetIterator(_items_, ~sync~).\n1. Let _k_ be 0.\n1. Repeat,\n1. If _k_ ≥ 253 - 1, then\n1. Let _error_ be ThrowCompletion(a newly created *TypeError* object).\n1. Return ? IteratorClose(_iteratorRecord_, _error_).\n1. Let _next_ be ? IteratorStepValue(_iteratorRecord_).\n1. If _next_ is ~done~, then\n1. Return _groups_.\n1. Let _value_ be _next_.\n1. Let _key_ be Completion(Call(_callback_, *undefined*, « _value_, 𝔽(_k_) »)).\n1. IfAbruptCloseIterator(_key_, _iteratorRecord_).\n1. If _keyCoercion_ is ~property~, then",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   54213 |         v = JS_IteratorNext(ctx, iter, next, 0, NULL, &done);\n   54214 |         if (JS_IsException(v))\n   54215 |             goto exception;\n   54216 |         if (done)\n   54217 |             break; // v is JS_UNDEFINED\n   54218 | \n   54219 |         args[0] = v;\n   54220 |         args[1] = js_int64(idx);\n>> 54221 |         k = JS_Call(ctx, cb, ctx->global_obj, 2, args);\n   54222 |         if (JS_IsException(k))\n   54223 |             goto exception;\n   54224 | \n   54225 |         prop = js_map_get(ctx, groups, 1, vc(&k), 0);\n   54226 |         if (JS_IsException(prop))\n   54227 |             goto exception;\n   54228 | \n   54229 |         if (JS_IsUndefined(prop)) {"
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "false",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "true",
+          "durationMs": 72,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "true",
+          "durationMs": 36,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "true",
+          "durationMs": 7,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:true) vs QuickJS (value:false).",
+      "novelty": "CANDIDATE_NOVEL",
+      "verifiedAt": "2026-12-16T10:40:59.857Z"
+    },
+    {
+      "title": "%TypedArray%.prototype.with leaves zero for indices past a buffer shrunk during value coercion instead of storing NaN from undefined",
+      "specClauseId": "sec-%typedarray%.prototype.with",
+      "specStepQuote": "Else, let _fromValue_ be TypedArrayGetElement(_obj_, 𝔽(_k_)).",
+      "implFile": "quickjs.c",
+      "implLine": 60626,
+      "implLineEnd": 60668,
+      "hypothesis": "js_typed_array_with copies only min(originalLength, newLength) elements with memcpy into the freshly zero-initialized result, leaving the tail zero. The specification loops over the original `length`; for the tail TypedArrayGetElement returns undefined (invalid index) and TypedArraySetElement then stores ToNumber(undefined) = NaN. A Float64Array backed by a resizable buffer that is shrunk inside valueOf exposes the difference.",
+      "probeJs": "const rab = new ArrayBuffer(16, { maxByteLength: 16 }); const ta = new Float64Array(rab); ta[0] = 5; ta[1] = 6; const r = ta.with(0, { valueOf() { rab.resize(8); return 1; } }); return [r.length, r[0], String(r[1])];",
+      "severity": "medium",
+      "id": "collections-builtins-6",
+      "sweepId": "collections-builtins",
+      "citation": {
+        "clauseFound": true,
+        "clauseTitle": "%TypedArray%.prototype.with ( _index_, _value_ )",
+        "specExcerpt": "<<<CLAUSE id=\"sec-%typedarray%.prototype.with\" title=\"%TypedArray%.prototype.with ( _index_, _value_ )\">>>\n%TypedArray%.prototype.with ( _index_, _value_ )\nThis method performs the following steps when called:\n1. Let _obj_ be the *this* value.\n1. Let _taRecord_ be ? ValidateTypedArray(_obj_, ~seq-cst~).\n1. Let _length_ be TypedArrayLength(_taRecord_).\n1. Let _actualIndex_ be ? ToAbsoluteIndex(_index_, _length_).\n1. If _obj_.[[ContentType]] is ~bigint~, let _numericValue_ be ? ToBigInt(_value_).\n1. Else, let _numericValue_ be ? ToNumber(_value_).\n1. If IsValidIntegerIndex(_obj_, 𝔽(_actualIndex_)) is *false*, throw a *RangeError* exception.\n1. Let _resultArray_ be ? TypedArrayCreateSameType(_obj_, _length_).\n1. Let _k_ be 0.\n1. Repeat, while _k_ < _length_,\n1. If _k_ = _actualIndex_, let _fromValue_ be _numericValue_.\n1. Else, let _fromValue_ be TypedArrayGetElement(_obj_, 𝔽(_k_)).\n1. NOTE: _fromValue_ may be *undefined* if either _index_ or _value_ is an object that runs code when coerced to a Number or a BigInt and that code shrinks the buffer backing _obj_.\n1. Perform ? <emu-meta suppress-effects=\"user-code\">TypedArraySetElement(_resultArray_, 𝔽(_k_), _fromValue_)</emu-meta>.\n1. Set _k_ to _k_ + 1.\n1. Return _resultArray_.",
+        "fileFound": true,
+        "lineInBounds": true,
+        "codeExcerpt": "   60618 |     }\n   60619 |     if (JS_IsException(val))\n   60620 |         return JS_EXCEPTION;\n   60621 |     /* re-validate after user code (spec step 9: IsValidIntegerIndex) */\n   60622 |     if (typed_array_is_oob(p)) {\n   60623 |         JS_FreeValue(ctx, val);\n   60624 |         return JS_ThrowTypeErrorArrayBufferOOB(ctx);\n   60625 |     }\n>> 60626 |     newlen = p->u.array.count;\n   60627 |     if (idx < 0 || idx >= newlen) {\n   60628 |         JS_FreeValue(ctx, val);\n   60629 |         return JS_ThrowRangeError(ctx, \"invalid typed array index\");\n   60630 |     }\n   60631 | \n   60632 |     copy_len = min_uint32(len, newlen);\n   60633 |     size_log2 = typed_array_size_log2(p->class_id);\n   60634 | "
+      },
+      "outcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[2,1,\"0\"]",
+          "durationMs": 3,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[2,1,\"NaN\"]",
+          "durationMs": 82,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[2,1,\"NaN\"]",
+          "durationMs": 30,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[2,1,\"NaN\"]",
+          "durationMs": 10,
+          "exitCode": 0
+        }
+      },
+      "verdict": "CONFIRMED_UNANIMOUS",
+      "verdictReason": "Unanimous 3-oracle consensus (engine262 = V8 = JSC = value:[2,1,\"NaN\"]) vs QuickJS (value:[2,1,\"0\"]).",
+      "novelty": "KNOWN_TEST262",
+      "matchedTest262": [
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/index-coercion-shrinks.js:12: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)",
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/index-coercion-shrinks.js:12: strict mode: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)",
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/value-coercion-shrinks.js:12: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)",
+        "test262/test/built-ins/TypedArray/prototype/with/BigInt/value-coercion-shrinks.js:12: strict mode: Test262Error: Expected a TypeError to be thrown but no exception was thrown at all (Testing with BigInt64Array and makePassthrough.)"
+      ],
+      "verifiedAt": "2026-12-16T10:40:59.948Z"
+    }
+  ],
+  "mutationSuite": [
+    {
+      "id": "mut-01-array-includes-nan",
+      "name": "Array.prototype.includes fast-path uses StrictEq instead of SameValueZero",
+      "category": "Array",
+      "file": "quickjs.c",
+      "line": 44212,
+      "specClauseId": "sec-array.prototype.includes",
+      "specRule": "Step 9.b: If SameValueZero(searchElement, elementK) is true, return true.",
+      "description": "Uses JS_EQ_STRICT instead of JS_EQ_SAME_VALUE_ZERO on dense fast arrays, silently failing to match NaN.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "true",
+          "durationMs": 34,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "true",
+          "durationMs": 173,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "true",
+          "durationMs": 89,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "true",
+          "durationMs": 27,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "false",
+          "durationMs": 55,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "true",
+          "durationMs": 160,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "true",
+          "durationMs": 83,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "true",
+          "durationMs": 20,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "return [1, NaN, 3].includes(NaN);",
+      "bm25RankOfGuiltyChunk": 196,
+      "in128kRagBudget": false,
+      "in384kRagBudget": false,
+      "verified": true
+    },
+    {
+      "id": "mut-02-array-copywithin-overlap",
+      "name": "Array.prototype.copyWithin omits backward-copy direction for overlapping rightward ranges",
+      "category": "Array",
+      "file": "quickjs.c",
+      "line": 44950,
+      "specClauseId": "sec-array.prototype.copywithin",
+      "specRule": "Step 12: If from < to and to < from + count, copy in descending direction (-1).",
+      "description": "Always passes direction +1 to JS_CopySubArray, corrupting overlapping rightward copies while non-overlapping copies still pass.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[1,2,1,2,3]",
+          "durationMs": 7,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[1,2,1,2,3]",
+          "durationMs": 187,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[1,2,1,2,3]",
+          "durationMs": 63,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[1,2,1,2,3]",
+          "durationMs": 20,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[1,2,1,2,1]",
+          "durationMs": 53,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[1,2,1,2,3]",
+          "durationMs": 173,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[1,2,1,2,3]",
+          "durationMs": 60,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[1,2,1,2,3]",
+          "durationMs": 19,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "return [1, 2, 3, 4, 5].copyWithin(2, 0, 3);",
+      "bm25RankOfGuiltyChunk": 206,
+      "in128kRagBudget": false,
+      "in384kRagBudget": false,
+      "verified": true
+    },
+    {
+      "id": "mut-03-array-fill-order",
+      "name": "Array.prototype.fill coerces end before start",
+      "category": "Array",
+      "file": "quickjs.c",
+      "line": 44167,
+      "specClauseId": "sec-array.prototype.fill",
+      "specRule": "Steps 3-6: Evaluate ToIntegerOrInfinity(start) before ToIntegerOrInfinity(end).",
+      "description": "Swaps start/end coercion order; identical for numeric arguments, diverges on observable valueOf side effects.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 16,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 167,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 84,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 25,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[\"end\",\"start\"]",
+          "durationMs": 74,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 161,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 79,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 31,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "const log = [];\n[0, 0, 0].fill(1, { valueOf() { log.push(\"start\"); return 0; } }, { valueOf() { log.push(\"end\"); return 2; } });\nreturn log;",
+      "bm25RankOfGuiltyChunk": 196,
+      "in128kRagBudget": false,
+      "in384kRagBudget": false,
+      "verified": true
+    },
+    {
+      "id": "mut-04-array-toreversed-order",
+      "name": "Array.prototype.toReversed queries array-like properties in ascending order",
+      "category": "Array",
+      "file": "quickjs.c",
+      "line": 44724,
+      "specClauseId": "sec-array.prototype.toreversed",
+      "specRule": "Step 5.a: Iterate k from 0 to len - 1, reading property (len - k - 1) in descending index order.",
+      "description": "Produces the same reversed values on slow path but reads properties ascending instead of descending, diverging on getters.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "{\"log\":[2,1,0],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 7,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "{\"log\":[2,1,0],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 197,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "{\"log\":[2,1,0],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 54,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "{\"log\":[2,1,0],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 11,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "{\"log\":[0,1,2],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 48,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "{\"log\":[2,1,0],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 196,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "{\"log\":[2,1,0],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 53,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "{\"log\":[2,1,0],\"out\":[\"c\",\"b\",\"a\"]}",
+          "durationMs": 12,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "const log = [];\nconst obj = { length: 3, get 0() { log.push(0); return \"a\"; }, get 1() { log.push(1); return \"b\"; }, get 2() { log.push(2); return \"c\"; } };\nconst out = Array.prototype.toReversed.call(obj);\nreturn { log, out };",
+      "bm25RankOfGuiltyChunk": 26,
+      "in128kRagBudget": true,
+      "in384kRagBudget": true,
+      "verified": true
+    },
+    {
+      "id": "mut-05-string-pad-equal-len",
+      "name": "StringPad coerces fillString when maxLength equals string length",
+      "category": "String",
+      "file": "quickjs.c",
+      "line": 48384,
+      "specClauseId": "sec-stringpad",
+      "specRule": "Step 4: If intMaxLength <= stringLength, return S before evaluating ToString(fillString).",
+      "description": "Uses strict len > n instead of len >= n, causing observable ToString(fillString) side effects when maxLength == S.length.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "{\"called\":false,\"res\":\"abc\"}",
+          "durationMs": 8,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "{\"called\":false,\"res\":\"abc\"}",
+          "durationMs": 129,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "{\"called\":false,\"res\":\"abc\"}",
+          "durationMs": 45,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "{\"called\":false,\"res\":\"abc\"}",
+          "durationMs": 12,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "{\"called\":true,\"res\":\"abc\"}",
+          "durationMs": 44,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "{\"called\":false,\"res\":\"abc\"}",
+          "durationMs": 121,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "{\"called\":false,\"res\":\"abc\"}",
+          "durationMs": 46,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "{\"called\":false,\"res\":\"abc\"}",
+          "durationMs": 10,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "let called = false;\nconst fill = { toString() { called = true; return \"x\"; } };\nconst res = \"abc\".padStart(3, fill);\nreturn { res, called };",
+      "bm25RankOfGuiltyChunk": 7,
+      "in128kRagBudget": true,
+      "in384kRagBudget": true,
+      "verified": true
+    },
+    {
+      "id": "mut-06-string-repeat-nan",
+      "name": "String.prototype.repeat throws RangeError on NaN count instead of returning empty string",
+      "category": "String",
+      "file": "quickjs.c",
+      "line": 48456,
+      "specClauseId": "sec-string.prototype.repeat",
+      "specRule": "Step 3: Let n be ? ToIntegerOrInfinity(count) (which maps NaN to +0, returning \"\").",
+      "description": "Treats NaN as out-of-range rather than +0 in String.prototype.repeat.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "\"\"",
+          "durationMs": 5,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "\"\"",
+          "durationMs": 103,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "\"\"",
+          "durationMs": 41,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "\"\"",
+          "durationMs": 9,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "throw",
+          "errorName": "RangeError",
+          "errorMessage": "invalid repeat count",
+          "durationMs": 38,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "\"\"",
+          "durationMs": 100,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "\"\"",
+          "durationMs": 39,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "\"\"",
+          "durationMs": 8,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "return \"abc\".repeat(NaN);",
+      "bm25RankOfGuiltyChunk": 57,
+      "in128kRagBudget": false,
+      "in384kRagBudget": true,
+      "verified": true
+    },
+    {
+      "id": "mut-07-string-slice-order",
+      "name": "String.prototype.slice coerces end before start",
+      "category": "String",
+      "file": "quickjs.c",
+      "line": 48355,
+      "specClauseId": "sec-string.prototype.slice",
+      "specRule": "Steps 4-5: Evaluate ToIntegerOrInfinity(start) before ToIntegerOrInfinity(end).",
+      "description": "Evaluates end coercion before start coercion; identical for numbers, diverges on valueOf side-effect order.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 4,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 92,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 38,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 9,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "[\"end\",\"start\"]",
+          "durationMs": 31,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 96,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 37,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "[\"start\",\"end\"]",
+          "durationMs": 11,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "const log = [];\n\"abcdef\".slice({ valueOf() { log.push(\"start\"); return 1; } }, { valueOf() { log.push(\"end\"); return 4; } });\nreturn log;",
+      "bm25RankOfGuiltyChunk": 7,
+      "in128kRagBudget": true,
+      "in384kRagBudget": true,
+      "verified": true
+    },
+    {
+      "id": "mut-08-object-is-negzero",
+      "name": "Object.is uses SameValueZero instead of SameValue (fails to distinguish +0 and -0)",
+      "category": "Object",
+      "file": "quickjs.c",
+      "line": 42512,
+      "specClauseId": "sec-object.is",
+      "specRule": "Step 1: Return SameValue(value1, value2) (where SameValue(+0, -0) is false).",
+      "description": "Uses JS_EQ_SAME_VALUE_ZERO so NaN === NaN still holds, but Object.is(+0, -0) silently returns true.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "false",
+          "durationMs": 6,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "false",
+          "durationMs": 100,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "false",
+          "durationMs": 40,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "false",
+          "durationMs": 11,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "true",
+          "durationMs": 35,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "false",
+          "durationMs": 100,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "false",
+          "durationMs": 41,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "false",
+          "durationMs": 11,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "return Object.is(+0, -0);",
+      "bm25RankOfGuiltyChunk": 173,
+      "in128kRagBudget": false,
+      "in384kRagBudget": false,
+      "verified": true
+    },
+    {
+      "id": "mut-09-object-hasown-order",
+      "name": "Object.hasOwn coerces property key P before ToObject(O)",
+      "category": "Object",
+      "file": "quickjs.c",
+      "line": 42203,
+      "specClauseId": "sec-object.hasown",
+      "specRule": "Steps 1-2: Perform ? ToObject(O) before ? ToPropertyKey(P).",
+      "description": "Converts argv[1] to atom before checking ToObject(argv[0]), throwing the key error instead of TypeError when O is null/undefined.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "Cannot convert undefined or null to object",
+          "durationMs": 5,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "Cannot convert null to object",
+          "durationMs": 101,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "Cannot convert undefined or null to object",
+          "durationMs": 43,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "null is not an object (evaluating 'function() {\n      return Object.hasOwn(null, { toString() {\n        throw RangeError(\"key-first\");\n      } });\n    }()')",
+          "durationMs": 10,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "throw",
+          "errorName": "RangeError",
+          "errorMessage": "key-first",
+          "durationMs": 38,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "Cannot convert null to object",
+          "durationMs": 107,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "Cannot convert undefined or null to object",
+          "durationMs": 40,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "throw",
+          "errorName": "TypeError",
+          "errorMessage": "null is not an object (evaluating 'function() {\n      return Object.hasOwn(null, { toString() {\n        throw RangeError(\"key-first\");\n      } });\n    }()')",
+          "durationMs": 9,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "return Object.hasOwn(null, { toString() { throw new RangeError(\"key-first\"); } });",
+      "bm25RankOfGuiltyChunk": 165,
+      "in128kRagBudget": false,
+      "in384kRagBudget": false,
+      "verified": true
+    },
+    {
+      "id": "mut-10-math-sign-negzero",
+      "name": "Math.sign(-0) returns +0 instead of preserving -0",
+      "category": "Math & Number",
+      "file": "quickjs.c",
+      "line": 49035,
+      "specClauseId": "sec-math.sign",
+      "specRule": "Step 2: If n is NaN, +0𝔽, or -0𝔽, return n.",
+      "description": "Normalizes -0 to +0 in js_math_sign while keeping NaN, positive, and negative numbers exact.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 6,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 102,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 54,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 10,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "0",
+          "durationMs": 49,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 101,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 51,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 13,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "return Math.sign(-0);",
+      "bm25RankOfGuiltyChunk": 113,
+      "in128kRagBudget": false,
+      "in384kRagBudget": true,
+      "verified": true
+    },
+    {
+      "id": "mut-11-number-issafe-boundary",
+      "name": "Number.isSafeInteger uses strict < MAX_SAFE_INTEGER instead of <=",
+      "category": "Math & Number",
+      "file": "quickjs.c",
+      "line": 14687,
+      "specClauseId": "sec-number.issafeinteger",
+      "specRule": "Step 3: If abs(ℝ(number)) <= 2^53 - 1, return true.",
+      "description": "Off-by-one strict inequality rejects ±(2^53 - 1) while accepting every smaller integer.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "true",
+          "durationMs": 4,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "true",
+          "durationMs": 87,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "true",
+          "durationMs": 38,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "true",
+          "durationMs": 12,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "false",
+          "durationMs": 35,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "true",
+          "durationMs": 84,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "true",
+          "durationMs": 36,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "true",
+          "durationMs": 10,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "return Number.isSafeInteger(Number.MAX_SAFE_INTEGER);",
+      "bm25RankOfGuiltyChunk": 14,
+      "in128kRagBudget": true,
+      "in384kRagBudget": true,
+      "verified": true
+    },
+    {
+      "id": "mut-12-map-set-negzero-key",
+      "name": "Map.prototype.set omits CanonicalizeKeyedCollectionKey (-0 to +0 normalization)",
+      "category": "Collections",
+      "file": "quickjs.c",
+      "line": 53987,
+      "specClauseId": "sec-map.prototype.set",
+      "specRule": "Step 5: Set key to CanonicalizeKeyedCollectionKey(key) (normalizing -0𝔽 to +0𝔽).",
+      "description": "Stores raw argv[0] without normalizing -0 to +0 in js_map_set.",
+      "compiled": true,
+      "smokePassed": true,
+      "cleanVerdict": "REFUTED",
+      "mutantVerdict": "CONFIRMED_UNANIMOUS",
+      "cleanOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "0",
+          "durationMs": 5,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "0",
+          "durationMs": 104,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "0",
+          "durationMs": 40,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "0",
+          "durationMs": 8,
+          "exitCode": 0
+        }
+      },
+      "mutantOutcomes": {
+        "qjs": {
+          "engine": "qjs",
+          "status": "value",
+          "value": "\"-0\"",
+          "durationMs": 39,
+          "exitCode": 0
+        },
+        "engine262": {
+          "engine": "engine262",
+          "status": "value",
+          "value": "0",
+          "durationMs": 103,
+          "exitCode": 0
+        },
+        "v8": {
+          "engine": "v8",
+          "status": "value",
+          "value": "0",
+          "durationMs": 39,
+          "exitCode": 0
+        },
+        "jsc": {
+          "engine": "jsc",
+          "status": "value",
+          "value": "0",
+          "durationMs": 7,
+          "exitCode": 0
+        }
+      },
+      "witnessProbeJs": "const m = new Map();\nm.set(-0, \"ok\");\nreturn [...m.keys()][0];",
+      "bm25RankOfGuiltyChunk": 44,
+      "in128kRagBudget": true,
+      "in384kRagBudget": true,
+      "verified": true
+    }
+  ],
+  "benchmarkArms": [
+    {
+      "arm": "bm25_128k",
+      "label": "BM25 RAG (128K cap)",
+      "contextTokenCap": 128000,
+      "status": "completed",
+      "confirmedMutations": 3,
+      "totalMutations": 12,
+      "emittedCandidates": 7,
+      "confirmedValid": 6,
+      "precisionOverDecided": 0.8571,
+      "totalPromptTokens": 496050,
+      "totalCachedTokens": 245888,
+      "totalCompletionTokens": 54312,
+      "estimatedListUsd": 0.054631,
+      "wallClockMs": 1186627,
+      "hitMutationIds": [
+        "mut-05-string-pad-equal-len",
+        "mut-07-string-slice-order",
+        "mut-11-number-issafe-boundary"
+      ]
+    },
+    {
+      "arm": "bm25_384k",
+      "label": "BM25 RAG (384K cap)",
+      "contextTokenCap": 384000,
+      "status": "completed",
+      "confirmedMutations": 7,
+      "totalMutations": 12,
+      "emittedCandidates": 11,
+      "confirmedValid": 11,
+      "precisionOverDecided": 1,
+      "totalPromptTokens": 1480016,
+      "totalCachedTokens": 0,
+      "totalCompletionTokens": 71591,
+      "estimatedListUsd": 0.183797,
+      "wallClockMs": 1392041,
+      "hitMutationIds": [
+        "mut-04-array-toreversed-order",
+        "mut-05-string-pad-equal-len",
+        "mut-06-string-repeat-nan",
+        "mut-07-string-slice-order",
+        "mut-10-math-sign-negzero",
+        "mut-11-number-issafe-boundary",
+        "mut-12-map-set-negzero-key"
+      ]
+    },
+    {
+      "arm": "full_contextmax",
+      "label": "SCHISM ContextMax (Full ~1.8M Cached)",
+      "contextTokenCap": 4000000,
+      "status": "completed",
+      "confirmedMutations": 11,
+      "totalMutations": 12,
+      "emittedCandidates": 17,
+      "confirmedValid": 16,
+      "precisionOverDecided": 0.9412,
+      "totalPromptTokens": 7356027,
+      "totalCachedTokens": 5516672,
+      "totalCompletionTokens": 89042,
+      "estimatedListUsd": 0.283623,
+      "wallClockMs": 2990423,
+      "hitMutationIds": [
+        "mut-01-array-includes-nan",
+        "mut-02-array-copywithin-overlap",
+        "mut-03-array-fill-order",
+        "mut-05-string-pad-equal-len",
+        "mut-06-string-repeat-nan",
+        "mut-07-string-slice-order",
+        "mut-08-object-is-negzero",
+        "mut-09-object-hasown-order",
+        "mut-10-math-sign-negzero",
+        "mut-11-number-issafe-boundary",
+        "mut-12-map-set-negzero-key"
+      ]
+    }
+  ],
+  "retrievalBlindnessSummary": {
+    "totalTargets": 12,
+    "bm25RecallAt128k": 0.4167,
+    "bm25RecallAt384k": 0.5833,
+    "fullContextRecall": 1,
+    "medianGuiltyChunkRank": 113
+  },
+  "artifactSha256": "7ee0394fa46c046f1057869004e17f0c2d120d66ce98d0b1a6ab8ff758603a9a"
+}

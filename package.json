@@ -1,0 +1,28 @@
+{
+  "name": "schism",
+  "version": "1.0.0",
+  "description": "Whole-Spec x Whole-Implementation Conformance Auditing powered by SubQ Savant 1.4 (4M context)",
+  "type": "module",
+  "bin": {
+    "schism": "./src/cli.ts"
+  },
+  "scripts": {
+    "schism": "bun run src/cli.ts",
+    "prepare-corpus": "bun run src/cli.ts prepare",
+    "web": "bun run src/cli.ts web",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@engine262/engine262": "latest",
+    "openai": "latest",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}
